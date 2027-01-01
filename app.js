@@ -78,25 +78,26 @@ fields=info(EN?'Clickable drug / intervention records':'داروها و مداخ
 else{fields=info(t("domain"),esc(domainLabel(d.domain)))+info(t("phenotypes"),chips(d.phenotypes))+info(t("genomicTopics"),chips(d.genomic_topics))+info(t("evidenceNote"),'<span class="source-note">'+esc(d.evidence_note||"")+'</span>');const ids=arr(d.genomic_topics);const matches=D.genes.filter(g=>ids.includes(g.symbol));if(matches.length)fields+=info(t("suggestedGenes"),'<div class="chip-list">'+matches.map(g=>'<button class="chip" data-node="gene:'+esc(g.symbol)+'">'+esc(g.symbol)+' ↗</button>').join("")+'</div>');}
 const sources=d.sources||[];content.innerHTML='<section class="panel-card"><div class="detail-head"><div><h1>'+esc(title)+'</h1><p>'+esc(subtitle)+'</p></div><span class="kind">'+(n.id.startsWith("study:")?t("topic"):isGene?t("gene"):isPathway?t("pathway"):isTherapy?t("therapy"):t("condition"))+'</span></div><div class="detail-grid">'+fields+'</div>'+(sources.length?'<div class="info-block" style="margin-top:13px"><h3>'+t("sources")+'</h3><div class="source-links">'+sourceLinks(sources)+'</div></div>':"")+'<div class="notice">'+t("clinicalDisclaimer")+'</div></section>';}
 function renderDrug(drug,therapyId){
-const parent=D.therapies.find(x=>x.id===therapyId)||{};
-const term=encodeURIComponent(drug);
-const links=[
-["PubChem","https://pubchem.ncbi.nlm.nih.gov/#query="+term],
-["NCBI PubMed","https://pubmed.ncbi.nlm.nih.gov/?term="+term],
-["FDA drug labels","https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process"],
-["Drugs@FDA","https://www.accessdata.fda.gov/scripts/cder/daf/"],
-["EMA medicines","https://www.ema.europa.eu/en/medicines"],
-["ClinicalTrials.gov","https://clinicaltrials.gov/search?term="+term]
-];
+const parent=D.therapies.find(x=>x.id===therapyId)||{},rec=arr(D.drugRecords).find(x=>x.drug.toLowerCase()===String(drug).toLowerCase());
+const term=encodeURIComponent(drug),targets=arr(rec?.targets),biomarkers=arr(rec?.biomarkers);
+const targetHtml=targets.map(g=>knownGeneChip(g)).join("")||"—";
+const biomarkerHtml=biomarkers.map(g=>knownGeneChip(g)).join("")||"—";
+function knownGeneChip(g){return D.genes.some(x=>x.symbol===g)?'<button class="chip" data-node="gene:'+esc(g)+'">'+esc(g)+' ↗</button>':'<a class="chip" href="https://www.ncbi.nlm.nih.gov/gene/?term='+encodeURIComponent(g)+'" target="_blank" rel="noopener">'+esc(g)+' ↗</a>';}
+const phases=[["Early Phase 1","Early Phase 1"],["Phase 1","Phase 1"],["Phase 2","Phase 2"],["Phase 3","Phase 3"],["Phase 4","Phase 4"]];
+const links=[["PubChem","https://pubchem.ncbi.nlm.nih.gov/#query="+term],["PubMed","https://pubmed.ncbi.nlm.nih.gov/?term="+term],["FDA Drugs@FDA","https://www.accessdata.fda.gov/scripts/cder/daf/"],["EMA medicines","https://www.ema.europa.eu/en/medicines"],["ClinicalTrials.gov","https://clinicaltrials.gov/search?term="+term]];
 $("#crumbs").innerHTML='<span>'+t("home")+'</span><i>›</i><span>'+esc(parent.label||t("therapies"))+'</span><i>›</i><b>'+esc(drug)+'</b>';
-content.innerHTML='<section class="panel-card"><div class="detail-head"><div><h1>'+esc(drug)+'</h1><p>'+(EN?'Drug / intervention research record':'پرونده بررسی دارو یا مداخله')+'</p></div><span class="kind">'+(EN?'DRUG / TARGET':'دارو / هدف')+'</span></div><div class="detail-grid">'
-+info(EN?'Therapy group':'گروه درمان',esc(parent.label||'—'))
-+info(EN?'Catalogue status':'وضعیت در کاتالوگ',esc(parent.status||'—'))
-+info(EN?'Context and caution':'زمینه و ملاحظات',esc(parent.note||''))
-+info(EN?'Drug-specific evidence search':'جست‌وجوی شواهد اختصاصی دارو','<div class="source-links">'+links.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>')
-+info(EN?'Clinical trial phases':'فاز مطالعات بالینی','<p>'+(EN?'A medicine can be studied in different phases for different indications, combinations or patient groups. These links open live ClinicalTrials.gov searches; the phase must be confirmed in each individual study record.':'یک دارو ممکن است برای اندیکاسیون‌ها، ترکیب‌ها یا گروه‌های بیمار متفاوت در چند فاز بررسی شود. پیوندهای زیر جست‌وجوی زنده در ClinicalTrials.gov را باز می‌کنند؛ فاز نهایی باید در صفحه هر مطالعه جداگانه تأیید شود.')+'</p><div class="source-links">'+[['Early Phase 1','Early Phase 1'],['Phase 1','Phase 1'],['Phase 2','Phase 2'],['Phase 3','Phase 3'],['Phase 4','Phase 4']].map(x=>'<a href="https://clinicaltrials.gov/search?intr='+term+'&aggFilters=phase:'+encodeURIComponent(x[1])+'" target="_blank" rel="noopener">'+(EN?x[0]:'مطالعات '+x[0])+' ↗</a>').join("")+'</div>')
-+info(EN?'Gene / target relationship':'ارتباط با ژن و هدف مولکولی',EN?'A validated gene–drug relationship is not asserted by this catalogue entry. Review the exact indication, biomarker, target and regulatory label in the linked sources.':'این رکورد به‌تنهایی رابطه قطعی ژن–دارو را اثبات نمی‌کند. اندیکاسیون، نشانگر زیستی، هدف مولکولی و برچسب رگولاتوری را در منابع پیوندشده بررسی کنید.')
-+'</div><div class="notice">'+t("clinicalDisclaimer")+'</div><button class="record-button" id="backTherapy" style="margin-top:14px"><span><b>'+(EN?'Back to therapy group':'بازگشت به گروه درمان')+'</b></span><span>↶</span></button></section>';
+const fallback=EN?'No curated drug-specific mechanism record is available yet. Verify the exact indication in the live sources.':'هنوز پرونده اختصاصی مکانیسم این دارو ثبت نشده است؛ اندیکاسیون دقیق را در منابع زنده بررسی کنید.';
+const fields=info(EN?'Drug class':'رده دارویی',esc(rec?.class||parent.label||'—'))+
+info(EN?'Molecular mechanism':'مکانیسم مولکولی',esc(rec?.mechanism||fallback))+
+info(EN?'Molecular targets':'اهداف مولکولی','<div class="chip-list">'+targetHtml+'</div>')+
+info(EN?'Biomarkers / associated genes':'نشانگرها و ژن‌های مرتبط','<div class="chip-list">'+biomarkerHtml+'</div>')+
+info(EN?'Disease / treatment contexts':'زمینه‌های بیماری و درمان',chips(rec?.contexts||[parent.label||'—']))+
+info(EN?'Evidence and regulatory context':'سطح شواهد و وضعیت رگولاتوری',esc(rec?.evidence||parent.status||'—'))+
+info(EN?'Clinical trial phases':'فاز مطالعات بالینی','<p>'+(EN?'These are live registry searches, not a claim that a specific study exists in every phase. Confirm each study ID, intervention, recruitment status, results and indication.':'این پیوندها جست‌وجوی زنده هستند و به معنی وجود مطالعه مشخص در همه فازها نیستند. شناسه مطالعه، مداخله، وضعیت جذب، نتایج و اندیکاسیون را بررسی کنید.')+'</p><div class="source-links">'+phases.map(x=>'<a href="https://clinicaltrials.gov/search?intr='+term+'&aggFilters=phase:'+encodeURIComponent(x[1])+'" target="_blank" rel="noopener">'+(EN?x[0]:'مطالعات '+x[0])+' ↗</a>').join("")+'</div>')+
+info(EN?'Direct gene / RNA therapy distinction':'تفکیک ژن‌درمانی مستقیم و RNA درمانی',rec?.direct_gene_therapy?(EN?'This is a gene-transfer product: an adenoviral vector delivers IFNα2 genetic material locally to bladder urothelium. It is not a fertility gene therapy.':'این محصول انتقال ژن است: ناقل آدنوویروسی ماده ژنتیکی IFNα2 را به‌صورت موضعی به اوروتلیوم مثانه می‌رساند؛ ژن‌درمانی ناباروری نیست.'):(EN?'This record describes a drug targeting a protein/pathway, not a direct gene or RNA replacement/editing therapy.':'این رکورد دارویی هدف‌گیرنده پروتئین یا مسیر را توصیف می‌کند، نه جایگزینی یا ویرایش مستقیم ژن و RNA.'))+
+info(EN?'Reference resources':'منابع مرجع','<div class="source-links">'+links.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>')+
+info(EN?'Catalogue classification':'طبقه‌بندی کاتالوگ',esc(rec?.status||'group_level_only'));
+content.innerHTML='<section class="panel-card"><div class="detail-head"><div><h1>'+esc(drug)+'</h1><p>'+(EN?'Drug / intervention research record':'پرونده پژوهشی دارو یا مداخله')+'</p></div><span class="kind">'+(EN?'DRUG / TARGET':'دارو / هدف')+'</span></div><div class="detail-grid">'+fields+'</div><div class="notice">'+t("clinicalDisclaimer")+'</div><button class="record-button" id="backTherapy" style="margin-top:14px"><span><b>'+(EN?'Back to therapy group':'بازگشت به گروه درمان')+'</b></span><span>↶</span></button></section>';
 const back=$("#backTherapy");if(back)back.addEventListener("click",()=>select("therapy:"+therapyId));
 }
 function renderResources(){content.innerHTML='<div class="list-toolbar"><h1>'+t("resourcesTitle")+'</h1><span>'+t("external")+'</span></div><div class="record-list">'+Object.entries(sourceBase).map(([k,v])=>'<a class="record-button" href="'+v+'" target="_blank" rel="noopener" style="text-decoration:none"><span><b>'+esc(k)+'</b><small>'+(EN?"Scientific database and evidence":"پایگاه داده و شواهد علمی")+'</small></span><span>↗</span></a>').join("")+'</div>';}
