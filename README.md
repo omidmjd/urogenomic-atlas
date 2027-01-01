@@ -1,20 +1,21 @@
 # UrogenomicAtlas
 
-Persian-first research prototype for human genomics, urologic disease and male infertility.
+Persian-first, offline-capable research atlas for urologic oncology and male reproductive genomics.
 
-- Responsive RTL web interface; searchable curated seed catalogue.
-- GRCh38 framework; 32 illustrative genes, selected phenotypes, pathways and therapy categories.
-- Experimental gene therapy and germline editing explicitly separated from established care.
-- Not a clinical diagnostic or treatment decision system; records are incomplete and require source-level verification.
+## Current curated catalogue
+- 36 gene records
+- 10 disease / phenotype groups
+- 8 molecular pathways
+- 4 evidence-status groups
 
-## Web
-Open `index.html` locally. GitHub Pages workflow deploys the static app after Pages is enabled in repository settings.
+This is a curated starter catalogue, **not** a complete annotation of all human genes or a clinical decision-support system. Gene membership alone does not establish pathogenicity, diagnosis, prognosis, or treatment eligibility.
 
-## Windows
-Electron wrapper: `electron/main.cjs`. On Windows with Node.js 20+: `npm install && npm run dist:win`. GitHub Actions builds a Windows NSIS installer and uploads it as an artifact.
+## Run
+- **Web:** open `index.html` or deploy with GitHub Pages.
+- **Windows:** the Windows Actions workflow builds a portable Electron executable. Download the `UrogenomicAtlas-Windows` artifact from a successful run.
+- `data-catalog.js` is generated from the JSON catalog and bundled for reliable `file://` and offline use. When editing JSON, regenerate this bundle.
 
-## Planned integrations
-Ensembl, NCBI, ClinVar, ClinGen, OMIM, Orphanet, Reactome, KEGG, ClinicalTrials.gov, FDA and EMA. Imported data must preserve accession, release, date, license, assembly, transcript and evidence provenance.
+## Evidence and governance
+Verify records against current NCBI Gene, ClinVar, ClinGen, OMIM, Orphanet, Reactome, ClinicalTrials.gov, FDA and EMA releases. Authorization is indication-, biomarker-, line-, date- and jurisdiction-specific. Trial and preclinical approaches are not established care. See [DATA_GOVERNANCE.md](docs/DATA_GOVERNANCE.md).
 
-## Evidence policy
-Approval is indication- and jurisdiction-specific. Separate regulatory-approved/guideline-supported care, clinical trials and preclinical research. Never infer pathogenicity from gene membership alone.
+No patient upload or backend is required. Never commit identifiable patient data to this public repository.
