@@ -1,0 +1,13 @@
+{
+ "schema_version":"1.0",
+ "pathways":[
+  {"id":"androgen-signaling","name":"Androgen receptor signaling","genes":["AR","SRD5A2","CYP17A1","HSD3B1"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"homologous-recombination","name":"Homologous recombination repair","genes":["BRCA1","BRCA2","PALB2","RAD51C","RAD51D"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"mismatch-repair","name":"Mismatch repair","genes":["MLH1","MSH2","MSH6","PMS2"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"pi3k-akt","name":"PI3K-AKT-mTOR signaling","genes":["PTEN","PIK3CA","AKT1","TSC1","TSC2"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"spermatogenesis","name":"Spermatogenesis and meiosis","genes":["TEX11","DMRT1","SPATA16","DPY19L2","SYCP3"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"sperm-motility","name":"Sperm flagellum and motility","genes":["CATSPER1","DNAH1","CFAP43","CFAP44"],"resource":"NCBI Gene / literature","url":"https://www.ncbi.nlm.nih.gov/gene/"},
+  {"id":"gonadotropin","name":"GnRH and gonadotropin signaling","genes":["GNRHR","FSHR","LHCGR","KISS1R"],"resource":"Reactome","url":"https://reactome.org/"},
+  {"id":"hypoxia","name":"VHL-HIF hypoxia signaling","genes":["VHL","EGLN1","EPAS1","HIF1A"],"resource":"Reactome","url":"https://reactome.org/"}
+ ]
+}
