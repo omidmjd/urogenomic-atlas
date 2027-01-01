@@ -17,7 +17,7 @@ jobs:
         shell: pwsh
         run: |
           @'
-          {"name":"urogenomic-atlas","version":"0.2.0","private":true,"description":"UrogenomicAtlas desktop research prototype","main":"main.cjs","scripts":{"dist":"electron-builder --win portable"},"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8"},"build":{"appId":"org.urogenomicatlas.desktop","productName":"UrogenomicAtlas","files":["index.html","app.js","styles.css","data/**/*","docs/**/*","main.cjs","package.json"],"win":{"target":["portable"]}}}
+          {"name":"urogenomic-atlas","version":"0.2.0","private":true,"description":"UrogenomicAtlas desktop research prototype","main":"main.cjs","scripts":{"dist":"electron-builder --win portable"},"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8"},"build":{"appId":"org.urogenomicatlas.desktop","productName":"UrogenomicAtlas","files":["index.html","app.js","styles.css","data/**/*","data-catalog.js","docs/**/*","main.cjs","package.json"],"win":{"target":["portable"]}}}
           '@ | Set-Content package.json
           @'
           const {app,BrowserWindow}=require('electron');
