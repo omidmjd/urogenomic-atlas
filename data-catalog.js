@@ -1,4 +1,4 @@
-/* Generated from data/*.json; bundled for offline and Electron file:// use. */
+/* Curated research catalogue; verify live labels and trial records before clinical use. */
 window.UROGENOMIC_DATA = {
   "genes": [
     {
@@ -1001,6 +1001,285 @@ window.UROGENOMIC_DATA = {
         "FDA"
       ],
       "note": "No fertility gene therapy should be presented as established treatment without an applicable regulatory approval and guideline support."
+    },
+    {
+      "id": "prostate-arpi",
+      "label": "Prostate cancer · androgen pathway drugs",
+      "examples": [
+        "abiraterone",
+        "apalutamide",
+        "darolutamide",
+        "enzalutamide",
+        "bicalutamide",
+        "relugolix",
+        "degarelix",
+        "leuprolide",
+        "goserelin",
+        "triptorelin"
+      ],
+      "status": "FDA-approved in defined indications; stage and combination specific",
+      "url": "https://www.cancer.gov/about-cancer/treatment/drugs/prostate",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "prostate-chemo-rlt",
+      "label": "Prostate cancer · chemotherapy and radiopharmaceuticals",
+      "examples": [
+        "docetaxel",
+        "cabazitaxel",
+        "lutetium Lu 177 vipivotide tetraxetan",
+        "radium-223 dichloride"
+      ],
+      "status": "Approved in selected disease settings; verify current label",
+      "url": "https://www.cancer.gov/about-cancer/treatment/drugs/prostate",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "prostate-biomarker",
+      "label": "Prostate cancer · biomarker-directed drugs",
+      "examples": [
+        "olaparib",
+        "rucaparib",
+        "niraparib + abiraterone",
+        "talazoparib + enzalutamide",
+        "capivasertib + abiraterone"
+      ],
+      "status": "Biomarker-, line- and jurisdiction-specific",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies/approved-drug-list",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "bladder-systemic",
+      "label": "Bladder / urothelial cancer · systemic drugs",
+      "examples": [
+        "cisplatin",
+        "gemcitabine",
+        "pembrolizumab",
+        "nivolumab",
+        "avelumab",
+        "atezolizumab",
+        "durvalumab",
+        "enfortumab vedotin",
+        "erdafitinib"
+      ],
+      "status": "Multiple agents approved in specific NMIBC, MIBC or advanced settings",
+      "url": "https://www.cancer.gov/about-cancer/treatment/drugs/bladder",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "bladder-intravesical",
+      "label": "Bladder cancer · intravesical therapies",
+      "examples": [
+        "BCG",
+        "mitomycin",
+        "gemcitabine intravesical system",
+        "nadofaragene firadenovec",
+        "nogapendekin alfa inbakicept + BCG",
+        "valrubicin"
+      ],
+      "status": "Selected non-muscle-invasive bladder cancer settings",
+      "url": "https://www.cancer.gov/about-cancer/treatment/drugs/bladder",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "kidney-targeted",
+      "label": "Renal cell carcinoma · immunotherapy and targeted drugs",
+      "examples": [
+        "pembrolizumab",
+        "nivolumab",
+        "ipilimumab",
+        "avelumab",
+        "axitinib",
+        "cabozantinib",
+        "lenvatinib",
+        "pazopanib",
+        "sunitinib",
+        "tivozanib",
+        "belzutifan",
+        "everolimus",
+        "temsirolimus"
+      ],
+      "status": "Approved regimens depend on histology, risk group and treatment line",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies/approved-drug-list",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "testis-chemo",
+      "label": "Testicular germ-cell tumors · chemotherapy",
+      "examples": [
+        "bleomycin",
+        "etoposide",
+        "cisplatin",
+        "ifosfamide",
+        "carboplatin"
+      ],
+      "status": "Established agents in stage- and histology-specific regimens",
+      "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "penile-systemic",
+      "label": "Penile cancer · systemic treatment options",
+      "examples": [
+        "cisplatin",
+        "5-fluorouracil",
+        "paclitaxel",
+        "docetaxel",
+        "pembrolizumab (selected contexts; verify label)"
+      ],
+      "status": "Regimen and biomarker dependent; some uses are not tumor-specific approvals",
+      "url": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "male-infertility-endocrine",
+      "label": "Male infertility · endocrine therapies",
+      "examples": [
+        "hCG",
+        "FSH / human menopausal gonadotropin",
+        "pulsatile GnRH",
+        "clomiphene citrate (often off-label)",
+        "anastrozole (selected off-label use)"
+      ],
+      "status": "Established in selected endocrine etiologies; some uses off-label",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/male-infertility",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "male-infertility-procedures",
+      "label": "Male infertility · procedural treatments",
+      "examples": [
+        "varicocele repair in selected men",
+        "micro-TESE / TESE",
+        "reconstructive surgery for obstruction",
+        "IVF / ICSI"
+      ],
+      "status": "Guideline-based procedures; not medications",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/male-infertility",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    },
+    {
+      "id": "investigational",
+      "label": "Investigational drugs and advanced therapies",
+      "examples": [
+        "PARP inhibitor combinations",
+        "next-generation androgen receptor inhibitors/degraders",
+        "novel antibody-drug conjugates",
+        "radioligand therapies",
+        "gene and RNA therapy concepts"
+      ],
+      "status": "Research-stage; check each live trial and regulatory label",
+      "url": "https://clinicaltrials.gov/search?cond=Urologic%20Neoplasms",
+      "sources": [
+        "FDA / NCI",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
+    }
+  ],
+  "studies": [
+    {
+      "id": "all-urologic-trials",
+      "label": "Urologic cancers · all clinical trials",
+      "topic": "Prostate, bladder, kidney, testicular and penile cancer",
+      "url": "https://clinicaltrials.gov/search?cond=Urologic%20Neoplasms",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=urologic+neoplasms+clinical+trial",
+      "status": "Live registry query",
+      "note": "Filter by recruitment status, phase, intervention and results. Registry records change continuously."
+    },
+    {
+      "id": "prostate-trials",
+      "label": "Prostate cancer clinical trials",
+      "topic": "Hormonal, PARP, radioligand, immunotherapy and biomarker-selected studies",
+      "url": "https://clinicaltrials.gov/search?cond=Prostate%20Cancer",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=prostate+cancer+clinical+trial",
+      "status": "Live registry query",
+      "note": "Review phase, eligibility, recruitment and posted results."
+    },
+    {
+      "id": "bladder-trials",
+      "label": "Bladder cancer clinical trials",
+      "topic": "NMIBC, MIBC and advanced urothelial cancer",
+      "url": "https://clinicaltrials.gov/search?cond=Bladder%20Cancer",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=bladder+urothelial+cancer+clinical+trial",
+      "status": "Live registry query",
+      "note": "Includes intravesical agents, antibody-drug conjugates, immunotherapy and targeted agents."
+    },
+    {
+      "id": "kidney-trials",
+      "label": "Renal cancer clinical trials",
+      "topic": "Clear-cell, papillary, chromophobe and hereditary renal tumors",
+      "url": "https://clinicaltrials.gov/search?cond=Kidney%20Cancer",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=renal+cell+carcinoma+clinical+trial",
+      "status": "Live registry query",
+      "note": "Stratify by histology, line of therapy and molecular subtype."
+    },
+    {
+      "id": "testis-trials",
+      "label": "Testicular cancer clinical trials",
+      "topic": "Germ-cell tumors, salvage therapy, survivorship and fertility preservation",
+      "url": "https://clinicaltrials.gov/search?cond=Testicular%20Cancer",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=testicular+germ+cell+tumor+clinical+trial",
+      "status": "Live registry query",
+      "note": "Check trial phase, recruitment and posted results."
+    },
+    {
+      "id": "infertility-trials",
+      "label": "Male infertility clinical trials",
+      "topic": "Azoospermia, spermatogenesis, endocrine treatment and reproductive genetics",
+      "url": "https://clinicaltrials.gov/search?cond=Male%20Infertility",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=male+infertility+clinical+trial",
+      "status": "Live registry query",
+      "note": "May include observational as well as interventional studies."
+    },
+    {
+      "id": "gene-therapy-trials",
+      "label": "Gene therapy and reproductive genetics research",
+      "topic": "Gene editing, germ-cell biology and reproductive medicine",
+      "url": "https://clinicaltrials.gov/search?term=gene%20therapy%20male%20infertility",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=male+infertility+gene+therapy",
+      "status": "Research query; not an approved fertility gene-therapy list",
+      "note": "Preclinical concepts are not clinical treatment. Verify human study status and ethics approvals."
     }
   ]
 };
