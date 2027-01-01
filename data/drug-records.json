@@ -1,0 +1,455 @@
+{
+  "schema_version": "1.0",
+  "policy": "Research index only. Regulatory status is indication-, biomarker-, line-, date- and jurisdiction-specific. Links are live searches, not curated trial records.",
+  "records": [
+    {
+      "drug": "olaparib",
+      "class": "PARP inhibitor",
+      "mechanism": "Inhibits PARP1/2 catalytic activity and traps PARP on DNA, impairing repair of single-strand DNA damage.",
+      "targets": [
+        "PARP1",
+        "PARP2"
+      ],
+      "biomarkers": [
+        "BRCA1",
+        "BRCA2"
+      ],
+      "contexts": [
+        "Selected prostate cancer settings with qualifying homologous-recombination repair alterations"
+      ],
+      "evidence": "Regulatory-approved in selected indications; biomarker, combination, prior-treatment and jurisdiction specific.",
+      "status": "approved_context_specific",
+      "trial_query": "olaparib urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=olaparib",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=olaparib",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "rucaparib",
+      "class": "PARP inhibitor",
+      "mechanism": "PARP1/2 inhibition and PARP-DNA trapping; clinical sensitivity depends on tumor type and qualifying molecular alteration.",
+      "targets": [
+        "PARP1",
+        "PARP2"
+      ],
+      "biomarkers": [
+        "BRCA1",
+        "BRCA2"
+      ],
+      "contexts": [
+        "Selected prostate cancer settings; verify current local label and biomarker criteria"
+      ],
+      "evidence": "Indication-specific regulatory status; do not extrapolate across tumor types or genes.",
+      "status": "approved_context_specific",
+      "trial_query": "rucaparib urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=rucaparib",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=rucaparib",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "enzalutamide",
+      "class": "Androgen-receptor pathway inhibitor",
+      "mechanism": "Androgen-receptor antagonist that inhibits receptor signaling and downstream transcription.",
+      "targets": [
+        "AR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Prostate cancer across defined disease states and combinations"
+      ],
+      "evidence": "Established treatment in defined prostate-cancer indications; stage and combination specific.",
+      "status": "approved_context_specific",
+      "trial_query": "enzalutamide urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=enzalutamide",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=enzalutamide",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "abiraterone",
+      "class": "Androgen biosynthesis inhibitor",
+      "mechanism": "Inhibits CYP17A1, reducing androgen biosynthesis in testes, adrenals and tumor tissue.",
+      "targets": [
+        "CYP17A1",
+        "AR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Prostate cancer in defined disease states, generally with glucocorticoid co-medication"
+      ],
+      "evidence": "Established treatment in defined prostate-cancer indications; verify regimen and label.",
+      "status": "approved_context_specific",
+      "trial_query": "abiraterone urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=abiraterone",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=abiraterone",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "darolutamide",
+      "class": "Androgen-receptor inhibitor",
+      "mechanism": "Androgen-receptor antagonist that suppresses androgen-receptor-mediated tumor growth.",
+      "targets": [
+        "AR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Defined prostate-cancer settings, including specific combination regimens"
+      ],
+      "evidence": "Approved in specific prostate-cancer settings; not a universal indication.",
+      "status": "approved_context_specific",
+      "trial_query": "darolutamide urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=darolutamide",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=darolutamide",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "apalutamide",
+      "class": "Androgen-receptor inhibitor",
+      "mechanism": "Androgen-receptor antagonist that blocks androgen binding, nuclear translocation and transcriptional activity.",
+      "targets": [
+        "AR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Defined prostate-cancer disease states"
+      ],
+      "evidence": "Approved in specific prostate-cancer settings; verify current local label.",
+      "status": "approved_context_specific",
+      "trial_query": "apalutamide urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=apalutamide",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=apalutamide",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "docetaxel",
+      "class": "Taxane chemotherapy",
+      "mechanism": "Stabilizes microtubules and disrupts mitotic cell division.",
+      "targets": [
+        "TUBB",
+        "MAPT"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Prostate cancer and other malignancies in regimen-specific settings"
+      ],
+      "evidence": "Established cytotoxic agent; indication and combination are disease- and stage-specific.",
+      "status": "established_care_context_specific",
+      "trial_query": "docetaxel urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=docetaxel",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=docetaxel",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "lutetium Lu 177 vipivotide tetraxetan",
+      "class": "PSMA-targeted radioligand therapy",
+      "mechanism": "PSMA-binding ligand delivers beta-particle radiation to PSMA-expressing tumor cells.",
+      "targets": [
+        "FOLH1"
+      ],
+      "biomarkers": [
+        "FOLH1"
+      ],
+      "contexts": [
+        "Selected PSMA-positive advanced prostate cancer settings"
+      ],
+      "evidence": "Regulatory-approved in defined PSMA-positive prostate-cancer settings; confirm imaging and label criteria.",
+      "status": "approved_context_specific",
+      "trial_query": "lutetium Lu 177 vipivotide tetraxetan urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=lutetium%20Lu%20177%20vipivotide%20tetraxetan",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=lutetium%20Lu%20177%20vipivotide%20tetraxetan",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "erdafitinib",
+      "class": "FGFR inhibitor",
+      "mechanism": "Small-molecule inhibitor of FGFR family tyrosine kinase signaling.",
+      "targets": [
+        "FGFR3",
+        "FGFR2"
+      ],
+      "biomarkers": [
+        "FGFR3"
+      ],
+      "contexts": [
+        "Selected locally advanced or metastatic urothelial carcinoma with susceptible FGFR alterations"
+      ],
+      "evidence": "Biomarker-selected indication; alteration assay and current jurisdictional label must be checked.",
+      "status": "approved_context_specific",
+      "trial_query": "erdafitinib urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=erdafitinib",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=erdafitinib",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "enfortumab vedotin",
+      "class": "Nectin-4 antibody-drug conjugate",
+      "mechanism": "Antibody-drug conjugate binds Nectin-4 and delivers a microtubule-disrupting payload to tumor cells.",
+      "targets": [
+        "NECTIN4"
+      ],
+      "biomarkers": [
+        "NECTIN4"
+      ],
+      "contexts": [
+        "Defined locally advanced or metastatic urothelial carcinoma regimens, including combinations"
+      ],
+      "evidence": "Approved in specific urothelial-cancer settings; regimen and prior-treatment criteria matter.",
+      "status": "approved_context_specific",
+      "trial_query": "enfortumab vedotin urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=enfortumab%20vedotin",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=enfortumab%20vedotin",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "pembrolizumab",
+      "class": "PD-1 immune checkpoint inhibitor",
+      "mechanism": "Monoclonal antibody blocks PD-1 interaction with PD-L1/PD-L2 and restores antitumor T-cell activity.",
+      "targets": [
+        "PDCD1",
+        "CD274",
+        "PDCD1LG2"
+      ],
+      "biomarkers": [
+        "MSI",
+        "TMB",
+        "PD-L1"
+      ],
+      "contexts": [
+        "Selected bladder/urothelial and other cancer indications; biomarker and disease setting dependent"
+      ],
+      "evidence": "Multiple tumor-specific approvals and restrictions; do not infer eligibility from gene list alone.",
+      "status": "approved_context_specific",
+      "trial_query": "pembrolizumab urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=pembrolizumab",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=pembrolizumab",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "nadofaragene firadenovec",
+      "class": "Intravesical adenoviral gene therapy",
+      "mechanism": "Non-replicating adenoviral vector delivers interferon alfa-2b genetic material to bladder urothelium.",
+      "targets": [
+        "IFNA2"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected high-risk, BCG-unresponsive non-muscle-invasive bladder cancer settings"
+      ],
+      "evidence": "A gene-transfer product with a defined bladder-cancer indication; it is not a fertility gene therapy.",
+      "status": "approved_context_specific",
+      "trial_query": "nadofaragene firadenovec urology",
+      "direct_gene_therapy": true,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=nadofaragene%20firadenovec",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=nadofaragene%20firadenovec",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "belzutifan",
+      "class": "HIF-2α inhibitor",
+      "mechanism": "Inhibits hypoxia-inducible factor 2 alpha transcriptional activity.",
+      "targets": [
+        "EPAS1",
+        "VHL"
+      ],
+      "biomarkers": [
+        "VHL"
+      ],
+      "contexts": [
+        "Selected VHL-associated tumors and advanced renal-cell carcinoma settings"
+      ],
+      "evidence": "Indication-specific regulatory approvals; distinguish hereditary VHL disease from sporadic tumor findings.",
+      "status": "approved_context_specific",
+      "trial_query": "belzutifan urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=belzutifan",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=belzutifan",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "cabozantinib",
+      "class": "Multi-kinase inhibitor",
+      "mechanism": "Inhibits multiple receptor tyrosine kinases including MET, AXL and VEGFR-family signaling.",
+      "targets": [
+        "MET",
+        "AXL",
+        "KDR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Renal-cell carcinoma and other cancers in defined settings"
+      ],
+      "evidence": "Approved in specific disease settings; target biology does not mean a specific mutation is required.",
+      "status": "approved_context_specific",
+      "trial_query": "cabozantinib urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=cabozantinib",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=cabozantinib",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "nivolumab",
+      "class": "PD-1 immune checkpoint inhibitor",
+      "mechanism": "Monoclonal antibody blocks PD-1-mediated inhibitory signaling in T cells.",
+      "targets": [
+        "PDCD1",
+        "CD274",
+        "PDCD1LG2"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected renal-cell and urothelial cancer regimens; stage and combination specific"
+      ],
+      "evidence": "Approved in defined settings; regimen-specific label verification required.",
+      "status": "approved_context_specific",
+      "trial_query": "nivolumab urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=nivolumab",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=nivolumab",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "hCG",
+      "class": "Gonadotropin hormone therapy",
+      "mechanism": "Activates the LH receptor on Leydig cells, stimulating intratesticular testosterone production.",
+      "targets": [
+        "LHCGR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected hypogonadotropic hypogonadism and fertility-induction protocols"
+      ],
+      "evidence": "Established in selected endocrine causes of male infertility; not effective for all azoospermia etiologies.",
+      "status": "established_care_context_specific",
+      "trial_query": "hCG urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=hCG",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=hCG",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "FSH",
+      "class": "Gonadotropin hormone therapy",
+      "mechanism": "Activates FSH receptor on Sertoli cells and supports spermatogenesis in appropriate endocrine contexts.",
+      "targets": [
+        "FSHR"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected hypogonadotropic hypogonadism and specialist fertility protocols"
+      ],
+      "evidence": "Use is etiology- and protocol-specific; not a general treatment for genetic spermatogenic failure.",
+      "status": "established_care_context_specific",
+      "trial_query": "FSH urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=FSH",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=FSH",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "clomiphene citrate",
+      "class": "Selective estrogen receptor modulator",
+      "mechanism": "Modulates estrogen feedback at the hypothalamus and pituitary, potentially increasing endogenous LH and FSH.",
+      "targets": [
+        "ESR1",
+        "ESR2"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected male infertility or secondary hypogonadism contexts; commonly off-label in men"
+      ],
+      "evidence": "Off-label use in men; evidence and guideline support vary by phenotype and outcome.",
+      "status": "off_label_context_specific",
+      "trial_query": "clomiphene citrate urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=clomiphene%20citrate",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=clomiphene%20citrate",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    },
+    {
+      "drug": "anastrozole",
+      "class": "Aromatase inhibitor",
+      "mechanism": "Inhibits CYP19A1 aromatase and reduces conversion of androgens to estrogens.",
+      "targets": [
+        "CYP19A1"
+      ],
+      "biomarkers": [],
+      "contexts": [
+        "Selected men with altered testosterone-to-estradiol balance; off-label"
+      ],
+      "evidence": "Off-label and patient-selection dependent; not established for unselected male infertility.",
+      "status": "off_label_context_specific",
+      "trial_query": "anastrozole urology",
+      "direct_gene_therapy": false,
+      "source_links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=anastrozole",
+        "clinical_trials": "https://clinicaltrials.gov/search?term=anastrozole",
+        "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+        "ema": "https://www.ema.europa.eu/en/medicines"
+      }
+    }
+  ]
+}
