@@ -1,0 +1,10 @@
+{
+ "schema_version":"1.0",
+ "policy":"No blanket approval claims. Approval is specific to drug, indication, biomarker, line of therapy, date and jurisdiction. Verify current labels.",
+ "categories":[
+  {"id":"approved-contextual","label":"Regulatory-approved in specific indications","examples":["olaparib","rucaparib","enzalutamide","abiraterone","pembrolizumab","erdafitinib"],"status":"requires_live_label_verification","sources":["FDA Drugs@FDA","EMA EPAR"],"note":"Examples are not a claim that each drug is approved for every urologic cancer or every molecular finding."},
+  {"id":"clinical-trial","label":"Clinical investigation","examples":["investigational PARP combinations","radioligand approaches under study","novel androgen receptor degraders"],"status":"trial_registry_lookup_required","sources":["ClinicalTrials.gov"],"note":"Confirm trial phase, recruitment status, eligibility and study results directly in the registry."},
+  {"id":"preclinical","label":"Preclinical research","examples":["experimental gene-editing strategies","RNA therapeutics under laboratory study"],"status":"preclinical_only_unless_proven_otherwise","sources":["PubMed","ClinicalTrials.gov"],"note":"Preclinical activity is not evidence of human efficacy or clinical availability."},
+  {"id":"gene-therapy","label":"Gene therapy / genetic intervention research","examples":["research-stage reproductive gene correction concepts"],"status":"investigational","sources":["ClinicalTrials.gov","FDA"],"note":"No fertility gene therapy should be presented as established treatment without an applicable regulatory approval and guideline support."}
+ ]
+}
