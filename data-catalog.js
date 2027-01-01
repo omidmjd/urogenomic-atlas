@@ -1428,7 +1428,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "339829",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/339829",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "CCDC40",
@@ -1447,7 +1450,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "55036",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/55036",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "CCDC103",
@@ -1542,7 +1548,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "1767",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/1767",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAH11",
@@ -1561,7 +1570,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "8701",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/8701",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAI1",
@@ -1580,7 +1592,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "27019",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/27019",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAI2",
@@ -1599,7 +1614,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "64446",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/64446",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAAF1",
@@ -1618,7 +1636,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "123872",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/123872",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAAF2",
@@ -1637,7 +1658,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "55172",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/55172",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAAF3",
@@ -1656,7 +1680,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "352909",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/352909",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "DNAAF4",
@@ -1827,7 +1854,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "54768",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/54768",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "RSPH1",
@@ -1865,7 +1895,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "345895",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/345895",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "RSPH9",
@@ -1884,7 +1917,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "221421",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/221421",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "NME8",
@@ -1903,7 +1939,10 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "ClinGen",
         "PubMed"
-      ]
+      ],
+      "ncbi_gene_id": "51314",
+      "ncbi_gene_url": "https://www.ncbi.nlm.nih.gov/gene/51314",
+      "annotation_source": "KEGG human gene cross-reference to NCBI Gene"
     },
     {
       "symbol": "SPEF2",
