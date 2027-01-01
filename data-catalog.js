@@ -1,0 +1,1006 @@
+/* Generated from data/*.json; bundled for offline and Electron file:// use. */
+window.UROGENOMIC_DATA = {
+  "genes": [
+    {
+      "symbol": "BRCA1",
+      "name": "BRCA1 DNA repair associated",
+      "domains": [
+        "prostate_cancer_research",
+        "dna_repair"
+      ],
+      "pathways": [
+        "homologous_recombination",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Germline and somatic findings require context-specific interpretation; do not infer treatment eligibility from gene name alone.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "BRCA2",
+      "name": "BRCA2 DNA repair associated",
+      "domains": [
+        "prostate_cancer_research",
+        "dna_repair"
+      ],
+      "pathways": [
+        "homologous_recombination",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Variant classification and therapeutic relevance are variant-, tumor- and indication-specific.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "ATM",
+      "name": "ATM serine/threonine kinase",
+      "domains": [
+        "prostate_cancer_research",
+        "dna_repair"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle_checkpoint"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Do not assume all ATM variants have equivalent clinical significance.",
+      "sources": [
+        "NCBI Gene",
+        "ClinVar",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "CHEK2",
+      "name": "checkpoint kinase 2",
+      "domains": [
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle_checkpoint"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Risk estimates depend on variant and family context.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen"
+      ]
+    },
+    {
+      "symbol": "HOXB13",
+      "name": "homeobox B13",
+      "domains": [
+        "prostate_cancer"
+      ],
+      "pathways": [
+        "transcriptional_regulation",
+        "prostate_development"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Selected germline variants are associated with prostate cancer predisposition; variant-specific assessment required.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "MSH2",
+      "name": "MutS homolog 2",
+      "domains": [
+        "urothelial_cancer",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mismatch_repair"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Mismatch-repair testing is interpreted using validated tumor and germline workflows.",
+      "sources": [
+        "NCBI Gene",
+        "ClinVar",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "MLH1",
+      "name": "MutL homolog 1",
+      "domains": [
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mismatch_repair"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Follow validated tumor and germline interpretation standards.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen"
+      ]
+    },
+    {
+      "symbol": "MSH6",
+      "name": "MutS homolog 6",
+      "domains": [
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mismatch_repair"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Variant interpretation is transcript- and evidence-dependent.",
+      "sources": [
+        "NCBI Gene",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "PMS2",
+      "name": "PMS1 homolog 2",
+      "domains": [
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mismatch_repair"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Pseudogene-aware assay design and interpretation are important.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen"
+      ]
+    },
+    {
+      "symbol": "AR",
+      "name": "androgen receptor",
+      "domains": [
+        "prostate_biology"
+      ],
+      "pathways": [
+        "androgen_signaling",
+        "transcriptional_regulation"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Androgen receptor biology is central to prostate physiology and cancer; resistance mechanisms are heterogeneous.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "PTEN",
+      "name": "phosphatase and tensin homolog",
+      "domains": [
+        "prostate_cancer"
+      ],
+      "pathways": [
+        "PI3K_AKT_signaling",
+        "tumor_suppression"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Assay type and tumor context affect interpretation.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "TP53",
+      "name": "tumor protein p53",
+      "domains": [
+        "urologic_cancers"
+      ],
+      "pathways": [
+        "apoptosis",
+        "cell_cycle",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Somatic findings are not equivalent to germline Li-Fraumeni diagnosis.",
+      "sources": [
+        "NCBI Gene",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "VHL",
+      "name": "von Hippel-Lindau tumor suppressor",
+      "domains": [
+        "renal_cell_carcinoma"
+      ],
+      "pathways": [
+        "hypoxia_response",
+        "HIF_signaling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Distinguish hereditary syndrome evaluation from tumor-only findings.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "MET",
+      "name": "MET proto-oncogene, receptor tyrosine kinase",
+      "domains": [
+        "renal_cell_carcinoma"
+      ],
+      "pathways": [
+        "RTK_signaling",
+        "HGF_MET"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Specific alterations and histology matter; do not generalize across all MET variants.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "FH",
+      "name": "fumarate hydratase",
+      "domains": [
+        "renal_cancer",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "TCA_cycle",
+        "cellular_metabolism"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Potential hereditary leiomyomatosis and renal cell cancer association requires formal genetics assessment.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "FLCN",
+      "name": "folliculin",
+      "domains": [
+        "renal_cancer",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mTOR_signaling",
+        "cellular_metabolism"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Birt-Hogg-Dube syndrome context; variant classification required.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "TSC1",
+      "name": "TSC complex subunit 1",
+      "domains": [
+        "renal_tumors"
+      ],
+      "pathways": [
+        "mTOR_signaling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Interpret in phenotype and tumor context.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "TSC2",
+      "name": "TSC complex subunit 2",
+      "domains": [
+        "renal_tumors"
+      ],
+      "pathways": [
+        "mTOR_signaling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Interpret in phenotype and tumor context.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "RB1",
+      "name": "RB transcriptional corepressor 1",
+      "domains": [
+        "testicular_germ_cell_tumor_research"
+      ],
+      "pathways": [
+        "cell_cycle"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "This inclusion is a pathway/research index, not a claim of routine germ-cell tumor testing utility.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "KIT",
+      "name": "KIT proto-oncogene, receptor tyrosine kinase",
+      "domains": [
+        "testicular_germ_cell_tumor_research"
+      ],
+      "pathways": [
+        "RTK_signaling",
+        "MAPK_signaling"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Alteration relevance depends on histology and evidence; not a universal clinical biomarker.",
+      "sources": [
+        "NCBI Gene",
+        "Reactome"
+      ]
+    },
+    {
+      "symbol": "SRY",
+      "name": "sex determining region Y",
+      "domains": [
+        "sex_development",
+        "male_infertility"
+      ],
+      "pathways": [
+        "gonadal_development",
+        "sex_determination"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Disorders of sex development require specialist genetic and endocrine evaluation.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "AZF",
+      "name": "azoospermia factor regions (Y chromosome)",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis"
+      ],
+      "evidence_level": "established_clinical_association",
+      "clinical_note": "AZFa/b/c deletion testing has defined indications; use validated assays and current guidelines.",
+      "sources": [
+        "NCBI",
+        "ESHRE/EAU guidance"
+      ]
+    },
+    {
+      "symbol": "CFTR",
+      "name": "CF transmembrane conductance regulator",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "epithelial_ion_transport"
+      ],
+      "evidence_level": "established_gene_disease_association",
+      "clinical_note": "Selected variants are associated with congenital absence of the vas deferens; partner testing and reproductive genetics context matter.",
+      "sources": [
+        "NCBI Gene",
+        "ClinVar",
+        "ACMG"
+      ]
+    },
+    {
+      "symbol": "TEX11",
+      "name": "testis expressed 11",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Evidence is phenotype- and variant-dependent; not all rare variants are causal.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM",
+        "ClinVar"
+      ]
+    },
+    {
+      "symbol": "DMRT1",
+      "name": "doublesex and mab-3 related transcription factor 1",
+      "domains": [
+        "sex_development",
+        "male_infertility"
+      ],
+      "pathways": [
+        "gonadal_development"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Clinical interpretation requires phenotype correlation and validated variant classification.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "NR5A1",
+      "name": "nuclear receptor subfamily 5 group A member 1",
+      "domains": [
+        "sex_development",
+        "male_infertility"
+      ],
+      "pathways": [
+        "steroidogenesis",
+        "gonadal_development"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Phenotypes can vary; specialist interpretation is essential.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "FSHR",
+      "name": "follicle stimulating hormone receptor",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "gonadotropin_signaling",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Assess endocrine phenotype and variant evidence; avoid single-variant causal assumptions.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "LHCGR",
+      "name": "luteinizing hormone/choriogonadotropin receptor",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "gonadotropin_signaling",
+        "steroidogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Interpret alongside hormone levels and phenotype.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "GNRHR",
+      "name": "gonadotropin releasing hormone receptor",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "GnRH_signaling",
+        "gonadotropin_signaling"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Relevant in selected hypogonadotropic hypogonadism phenotypes.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "KAL1",
+      "name": "anosmin 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "GnRH_neuron_migration"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Historical symbol; current HGNC symbol ANOS1. Use current nomenclature in clinical systems.",
+      "sources": [
+        "HGNC",
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "ANOS1",
+      "name": "anosmin 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "GnRH_neuron_migration"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected Kallmann syndrome phenotypes; inheritance and variant classification matter.",
+      "sources": [
+        "HGNC",
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "CATSPER1",
+      "name": "cation channel sperm associated 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Candidate in selected sperm motility phenotypes; clinical evidence varies by gene and variant.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "DNAH1",
+      "name": "dynein axonemal heavy chain 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "ciliary_motility",
+        "sperm_flagellum"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Consider in appropriate flagellar/motility phenotype with comprehensive genetic assessment.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "CFAP43",
+      "name": "cilia and flagella associated protein 43",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Rare disease associations require phenotype and segregation support.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "SPATA16",
+      "name": "spermatogenesis associated 16",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "acrosome_biogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Rare variants require careful classification and phenotype match.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    },
+    {
+      "symbol": "DPY19L2",
+      "name": "dpy-19 like 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermiogenesis",
+        "acrosome_formation"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected globozoospermia cases; validate copy-number/structural variant assay.",
+      "sources": [
+        "NCBI Gene",
+        "OMIM"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "prostate-cancer",
+      "name": "Prostate cancer",
+      "domain": "oncology",
+      "phenotypes": [
+        "localized",
+        "locally_advanced",
+        "metastatic"
+      ],
+      "genomic_topics": [
+        "AR",
+        "BRCA1",
+        "BRCA2",
+        "ATM",
+        "CHEK2",
+        "HOXB13",
+        "PTEN",
+        "MSH2",
+        "MLH1"
+      ],
+      "evidence_note": "Testing and therapy selection are stage-, biomarker-, assay- and jurisdiction-specific.",
+      "sources": [
+        "NCI PDQ",
+        "EAU Guidelines",
+        "NCCN"
+      ]
+    },
+    {
+      "id": "bladder-cancer",
+      "name": "Bladder / urothelial carcinoma",
+      "domain": "oncology",
+      "phenotypes": [
+        "non_muscle_invasive",
+        "muscle_invasive",
+        "advanced"
+      ],
+      "genomic_topics": [
+        "FGFR3",
+        "TP53",
+        "RB1",
+        "ERBB2",
+        "ERCC2",
+        "MSH2"
+      ],
+      "evidence_note": "Molecular testing utility varies by stage and treatment context.",
+      "sources": [
+        "NCI PDQ",
+        "EAU Guidelines"
+      ]
+    },
+    {
+      "id": "renal-cell-carcinoma",
+      "name": "Renal cell carcinoma",
+      "domain": "oncology",
+      "phenotypes": [
+        "clear_cell",
+        "papillary",
+        "chromophobe",
+        "other"
+      ],
+      "genomic_topics": [
+        "VHL",
+        "PBRM1",
+        "BAP1",
+        "SETD2",
+        "MET",
+        "FH",
+        "FLCN"
+      ],
+      "evidence_note": "Histologic subtype and hereditary context are essential.",
+      "sources": [
+        "NCI PDQ",
+        "EAU Guidelines"
+      ]
+    },
+    {
+      "id": "testicular-germ-cell",
+      "name": "Testicular germ-cell tumors",
+      "domain": "oncology",
+      "phenotypes": [
+        "seminoma",
+        "nonseminoma"
+      ],
+      "genomic_topics": [
+        "KIT",
+        "KRAS",
+        "12p_gain"
+      ],
+      "evidence_note": "Do not treat exploratory genomic observations as routine predictive biomarkers.",
+      "sources": [
+        "NCI PDQ",
+        "EAU Guidelines"
+      ]
+    },
+    {
+      "id": "penile-cancer",
+      "name": "Penile cancer",
+      "domain": "oncology",
+      "phenotypes": [
+        "squamous_cell"
+      ],
+      "genomic_topics": [
+        "HPV_associated_pathways",
+        "TP53",
+        "CDKN2A"
+      ],
+      "evidence_note": "Molecular landscape is evolving; standard care is guideline-based.",
+      "sources": [
+        "NCI PDQ",
+        "EAU Guidelines"
+      ]
+    },
+    {
+      "id": "male-infertility",
+      "name": "Male infertility",
+      "domain": "reproductive",
+      "phenotypes": [
+        "azoospermia",
+        "oligozoospermia",
+        "spermatogenic_failure",
+        "sperm_motility_disorder"
+      ],
+      "genomic_topics": [
+        "AZF",
+        "CFTR",
+        "TEX11",
+        "NR5A1",
+        "DMRT1",
+        "FSHR",
+        "LHCGR",
+        "GNRHR"
+      ],
+      "evidence_note": "Genetic testing indications depend on semen parameters, examination and endocrine phenotype.",
+      "sources": [
+        "AUA/ASRM Guideline",
+        "EAU Sexual and Reproductive Health Guidelines"
+      ]
+    },
+    {
+      "id": "congenital-absence-vas-deferens",
+      "name": "Congenital absence of vas deferens",
+      "domain": "reproductive",
+      "phenotypes": [
+        "unilateral",
+        "bilateral"
+      ],
+      "genomic_topics": [
+        "CFTR",
+        "ADGRG2"
+      ],
+      "evidence_note": "CFTR testing and partner/reproductive counseling should follow current professional guidance.",
+      "sources": [
+        "AUA/ASRM Guideline",
+        "ACMG"
+      ]
+    },
+    {
+      "id": "hypogonadotropic-hypogonadism",
+      "name": "Hypogonadotropic hypogonadism",
+      "domain": "reproductive_endocrine",
+      "phenotypes": [
+        "congenital",
+        "acquired"
+      ],
+      "genomic_topics": [
+        "ANOS1",
+        "GNRHR",
+        "FGFR1",
+        "KISS1R",
+        "TAC3",
+        "TACR3"
+      ],
+      "evidence_note": "Integrate clinical, endocrine and genetic assessment.",
+      "sources": [
+        "OMIM",
+        "Endocrine Society guidance"
+      ]
+    },
+    {
+      "id": "bph",
+      "name": "Benign prostatic hyperplasia",
+      "domain": "benign_urology",
+      "phenotypes": [
+        "lower_urinary_tract_symptoms"
+      ],
+      "genomic_topics": [],
+      "evidence_note": "Common multifactorial condition; no single-gene diagnostic claim is implied.",
+      "sources": [
+        "EAU Guidelines"
+      ]
+    },
+    {
+      "id": "urolithiasis",
+      "name": "Urolithiasis",
+      "domain": "benign_urology",
+      "phenotypes": [
+        "calcium_stone",
+        "uric_acid_stone",
+        "cystine_stone",
+        "struvite_stone"
+      ],
+      "genomic_topics": [
+        "SLC3A1",
+        "SLC7A9",
+        "AGXT",
+        "GRHPR",
+        "HOGA1"
+      ],
+      "evidence_note": "Consider monogenic evaluation in selected early-onset, recurrent or familial disease.",
+      "sources": [
+        "EAU Guidelines",
+        "GeneReviews"
+      ]
+    }
+  ],
+  "pathways": [
+    {
+      "id": "androgen-signaling",
+      "name": "Androgen receptor signaling",
+      "genes": [
+        "AR",
+        "SRD5A2",
+        "CYP17A1",
+        "HSD3B1"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "homologous-recombination",
+      "name": "Homologous recombination repair",
+      "genes": [
+        "BRCA1",
+        "BRCA2",
+        "PALB2",
+        "RAD51C",
+        "RAD51D"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "mismatch-repair",
+      "name": "Mismatch repair",
+      "genes": [
+        "MLH1",
+        "MSH2",
+        "MSH6",
+        "PMS2"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "pi3k-akt",
+      "name": "PI3K-AKT-mTOR signaling",
+      "genes": [
+        "PTEN",
+        "PIK3CA",
+        "AKT1",
+        "TSC1",
+        "TSC2"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "spermatogenesis",
+      "name": "Spermatogenesis and meiosis",
+      "genes": [
+        "TEX11",
+        "DMRT1",
+        "SPATA16",
+        "DPY19L2",
+        "SYCP3"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "sperm-motility",
+      "name": "Sperm flagellum and motility",
+      "genes": [
+        "CATSPER1",
+        "DNAH1",
+        "CFAP43",
+        "CFAP44"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "gonadotropin",
+      "name": "GnRH and gonadotropin signaling",
+      "genes": [
+        "GNRHR",
+        "FSHR",
+        "LHCGR",
+        "KISS1R"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "hypoxia",
+      "name": "VHL-HIF hypoxia signaling",
+      "genes": [
+        "VHL",
+        "EGLN1",
+        "EPAS1",
+        "HIF1A"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    }
+  ],
+  "therapies": [
+    {
+      "id": "approved-contextual",
+      "label": "Regulatory-approved in specific indications",
+      "examples": [
+        "olaparib",
+        "rucaparib",
+        "enzalutamide",
+        "abiraterone",
+        "pembrolizumab",
+        "erdafitinib"
+      ],
+      "status": "requires_live_label_verification",
+      "sources": [
+        "FDA Drugs@FDA",
+        "EMA EPAR"
+      ],
+      "note": "Examples are not a claim that each drug is approved for every urologic cancer or every molecular finding."
+    },
+    {
+      "id": "clinical-trial",
+      "label": "Clinical investigation",
+      "examples": [
+        "investigational PARP combinations",
+        "radioligand approaches under study",
+        "novel androgen receptor degraders"
+      ],
+      "status": "trial_registry_lookup_required",
+      "sources": [
+        "ClinicalTrials.gov"
+      ],
+      "note": "Confirm trial phase, recruitment status, eligibility and study results directly in the registry."
+    },
+    {
+      "id": "preclinical",
+      "label": "Preclinical research",
+      "examples": [
+        "experimental gene-editing strategies",
+        "RNA therapeutics under laboratory study"
+      ],
+      "status": "preclinical_only_unless_proven_otherwise",
+      "sources": [
+        "PubMed",
+        "ClinicalTrials.gov"
+      ],
+      "note": "Preclinical activity is not evidence of human efficacy or clinical availability."
+    },
+    {
+      "id": "gene-therapy",
+      "label": "Gene therapy / genetic intervention research",
+      "examples": [
+        "research-stage reproductive gene correction concepts"
+      ],
+      "status": "investigational",
+      "sources": [
+        "ClinicalTrials.gov",
+        "FDA"
+      ],
+      "note": "No fertility gene therapy should be presented as established treatment without an applicable regulatory approval and guideline support."
+    }
+  ]
+};
