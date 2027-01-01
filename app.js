@@ -58,13 +58,41 @@ fields=info(EN?'Gene identity & identifiers':'هویت ژن و شناسه‌ها
 +info(EN?'Authoritative gene resources':'پایگاه‌های مرجع اختصاصی این ژن','<div class="source-links">'+geneLinks.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>');
 }
 else if(isPathway){fields=info(t("relatedGenes"),'<div class="chip-list">'+arr(d.genes).map(g=>'<button class="chip" data-node="gene:'+esc(g)+'">'+esc(g)+' ↗</button>').join("")+'</div>')+info(t("source"),esc(d.resource||"—"))+info(t("identifier"),esc(d.id||"—"));if(d.url)fields+=info(t("source"),'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+t("openRef")+' ↗</a>');}
-else if(isTherapy){fields=info(t("examples"),chips(d.examples))+info(t("status"),esc(d.status||"—"))+info(t("description"),esc(d.note||""));}
+else if(isTherapy){
+const drugButtons=arr(d.examples).map(x=>'<button class="chip drug-chip" data-drug="'+esc(x)+'" data-therapy="'+esc(d.id||"")+'">'+esc(x)+' ↗</button>').join("");
+fields=info(EN?'Clickable drug / intervention records':'داروها و مداخلات قابل کلیک','<div class="chip-list">'+drugButtons+'</div>')
++info(t("status"),esc(d.status||"—"))
++info(t("description"),esc(d.note||""))
++info(EN?'Therapy category':'دسته درمان',esc(d.label||n.label))
++info(EN?'Evidence and regulatory resources':'منابع شواهد و وضعیت رگولاتوری','<div class="source-links"><a href="https://www.accessdata.fda.gov/scripts/cder/daf/" target="_blank" rel="noopener">FDA Drugs@FDA ↗</a><a href="https://www.ema.europa.eu/en/medicines" target="_blank" rel="noopener">EMA medicines ↗</a><a href="https://clinicaltrials.gov/search?term='+encodeURIComponent(d.label||n.label)+'" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.label||n.label)+'" target="_blank" rel="noopener">PubMed ↗</a></div>');
+}
 else{fields=info(t("domain"),esc(domainLabel(d.domain)))+info(t("phenotypes"),chips(d.phenotypes))+info(t("genomicTopics"),chips(d.genomic_topics))+info(t("evidenceNote"),'<span class="source-note">'+esc(d.evidence_note||"")+'</span>');const ids=arr(d.genomic_topics);const matches=D.genes.filter(g=>ids.includes(g.symbol));if(matches.length)fields+=info(t("suggestedGenes"),'<div class="chip-list">'+matches.map(g=>'<button class="chip" data-node="gene:'+esc(g.symbol)+'">'+esc(g.symbol)+' ↗</button>').join("")+'</div>');}
 const sources=d.sources||[];content.innerHTML='<section class="panel-card"><div class="detail-head"><div><h1>'+esc(title)+'</h1><p>'+esc(subtitle)+'</p></div><span class="kind">'+(n.id.startsWith("study:")?t("topic"):isGene?t("gene"):isPathway?t("pathway"):isTherapy?t("therapy"):t("condition"))+'</span></div><div class="detail-grid">'+fields+'</div>'+(sources.length?'<div class="info-block" style="margin-top:13px"><h3>'+t("sources")+'</h3><div class="source-links">'+sourceLinks(sources)+'</div></div>':"")+'<div class="notice">'+t("clinicalDisclaimer")+'</div></section>';}
+function renderDrug(drug,therapyId){
+const parent=D.therapies.find(x=>x.id===therapyId)||{};
+const term=encodeURIComponent(drug);
+const links=[
+["PubChem","https://pubchem.ncbi.nlm.nih.gov/#query="+term],
+["NCBI PubMed","https://pubmed.ncbi.nlm.nih.gov/?term="+term],
+["FDA drug labels","https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process"],
+["Drugs@FDA","https://www.accessdata.fda.gov/scripts/cder/daf/"],
+["EMA medicines","https://www.ema.europa.eu/en/medicines"],
+["ClinicalTrials.gov","https://clinicaltrials.gov/search?term="+term]
+];
+$("#crumbs").innerHTML='<span>'+t("home")+'</span><i>›</i><span>'+esc(parent.label||t("therapies"))+'</span><i>›</i><b>'+esc(drug)+'</b>';
+content.innerHTML='<section class="panel-card"><div class="detail-head"><div><h1>'+esc(drug)+'</h1><p>'+(EN?'Drug / intervention research record':'پرونده بررسی دارو یا مداخله')+'</p></div><span class="kind">'+(EN?'DRUG / TARGET':'دارو / هدف')+'</span></div><div class="detail-grid">'
++info(EN?'Therapy group':'گروه درمان',esc(parent.label||'—'))
++info(EN?'Catalogue status':'وضعیت در کاتالوگ',esc(parent.status||'—'))
++info(EN?'Context and caution':'زمینه و ملاحظات',esc(parent.note||''))
++info(EN?'Drug-specific evidence search':'جست‌وجوی شواهد اختصاصی دارو','<div class="source-links">'+links.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>')
++info(EN?'Gene / target relationship':'ارتباط با ژن و هدف مولکولی',EN?'A validated gene–drug relationship is not asserted by this catalogue entry. Review the exact indication, biomarker, target and regulatory label in the linked sources.':'این رکورد به‌تنهایی رابطه قطعی ژن–دارو را اثبات نمی‌کند. اندیکاسیون، نشانگر زیستی، هدف مولکولی و برچسب رگولاتوری را در منابع پیوندشده بررسی کنید.')
++'</div><div class="notice">'+t("clinicalDisclaimer")+'</div><button class="record-button" id="backTherapy" style="margin-top:14px"><span><b>'+(EN?'Back to therapy group':'بازگشت به گروه درمان')+'</b></span><span>↶</span></button></section>';
+const back=$("#backTherapy");if(back)back.addEventListener("click",()=>select("therapy:"+therapyId));
+}
 function renderResources(){content.innerHTML='<div class="list-toolbar"><h1>'+t("resourcesTitle")+'</h1><span>'+t("external")+'</span></div><div class="record-list">'+Object.entries(sourceBase).map(([k,v])=>'<a class="record-button" href="'+v+'" target="_blank" rel="noopener" style="text-decoration:none"><span><b>'+esc(k)+'</b><small>'+(EN?"Scientific database and evidence":"پایگاه داده و شواهد علمی")+'</small></span><span>↗</span></a>').join("")+'</div>';}
 function select(id){const n=findNode(id);if(!n)return;state.selected=n;crumb(n);drawTree();if(n.type==="overview")renderHome();else if(n.type==="resources")renderResources();else if(n.type==="record")renderRecord(n);else renderGroup(n);}
 treeEl.addEventListener("click",e=>{const b=e.target.closest("[data-node]");if(!b)return;const n=findNode(b.dataset.node);if(!n)return;if(n.children.length){if(state.expanded.has(n.id))state.expanded.delete(n.id);else state.expanded.add(n.id);}select(n.id);});
-content.addEventListener("click",e=>{const b=e.target.closest("[data-node]");if(b)select(b.dataset.node);});
+content.addEventListener("click",e=>{const drug=e.target.closest("[data-drug]");if(drug){renderDrug(drug.dataset.drug,drug.dataset.therapy);return;}const b=e.target.closest("[data-node]");if(b)select(b.dataset.node);});
 searchEl.addEventListener("input",()=>{state.query=searchEl.value.trim();drawTree();});
 $("#collapseAll").addEventListener("click",()=>{state.expanded.clear();drawTree();});
 $("#homeLink").addEventListener("click",e=>{e.preventDefault();select("overview");});
