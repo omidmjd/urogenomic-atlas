@@ -77,3 +77,36 @@ html[lang="en"] .net-node text{font-family:Inter,Arial,sans-serif}
 @keyframes network-flow{to{stroke-dashoffset:-240}}
 @media(max-width:950px){.app-shell{grid-template-columns:270px minmax(0,1fr)}}
 @media(max-width:680px){.app-shell{display:block}.welcome{padding:25px 20px;min-height:0}.welcome:after{font-size:70px;top:8px;left:12px}.metrics{gap:9px}.network-panel{padding:13px}.network-canvas svg{min-height:110px}.network-legend{gap:12px}.workspace{padding:18px 13px}}
+
+
+/* Expanded visual atlas dashboard */
+.welcome{display:flex;align-items:center;justify-content:space-between;gap:20px;isolation:isolate}
+.welcome-copy{position:relative;z-index:2;max-width:760px}
+.welcome-actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}
+.welcome-actions button{border:0;border-radius:10px;background:#247e63;color:#fff;padding:10px 15px;font-size:11px;font-weight:700;box-shadow:0 6px 16px #247e6326}
+.welcome-actions button span{margin-right:8px}
+.welcome-actions .welcome-secondary{background:#ffffffc9;color:#286d56;border:1px solid #cfe6d8;box-shadow:none}
+.hero-orbit{position:relative;width:190px;height:190px;flex:none;margin:0 28px}
+.orbit{position:absolute;border:1px solid #79b99b80;border-radius:50%;inset:8px;transform:rotate(-28deg) scaleY(.62)}
+.orbit-two{inset:25px;transform:rotate(55deg) scaleY(.68);border-color:#7d9acb80}
+.orbit-core{position:absolute;inset:55px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#2c9472,#4e9e91);color:#fff;font-weight:800;letter-spacing:2px;font-size:18px;box-shadow:0 10px 30px #328b6c45}
+.orbit-dot{position:absolute;width:12px;height:12px;border:3px solid #fff;border-radius:50%;background:#67ae8d;box-shadow:0 2px 8px #3b8a6a55}
+.dot-a{top:23px;left:43px}.dot-b{top:42px;right:14px;background:#8196ce}.dot-c{bottom:26px;left:18px;background:#c28eae}.dot-d{bottom:14px;right:46px;background:#d4a15d}
+.atlas-journey{margin:25px 0 18px}
+.atlas-journey .section-head{margin:0 0 13px}
+.mini-label{font-size:9px;letter-spacing:1px;color:#32856a;background:#eaf6ef;border:1px solid #d9eee1;border-radius:20px;padding:7px 10px}
+.journey-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.journey-card{display:flex;align-items:center;gap:12px;min-width:0;padding:15px;background:#fff;border:1px solid #e0ece5;border-radius:15px;text-align:right;box-shadow:0 6px 20px #285b4310;transition:.18s}
+.journey-card:hover{transform:translateY(-2px);border-color:#9acdb2;box-shadow:0 12px 24px #285b4318}
+.journey-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#e2f4e9,#f1f8f4);color:#278568;font-size:19px}
+.journey-copy{flex:1;min-width:0}
+.journey-copy b{display:block;font-size:12px;color:#294b3e}
+.journey-copy small{display:block;color:#87978e;font-size:10px;line-height:1.65;margin:3px 0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.journey-copy .journey-track{height:5px;background:#edf4ef;border-radius:10px;display:block;overflow:hidden}
+.journey-track i{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,#42a47c,#9bcfb0)}
+.journey-card>strong{font-size:17px;color:#2b876b;min-width:25px;text-align:center}
+.network-caption{font-size:10px;color:#91a198;text-align:center;margin:5px 0 0}
+html[lang="en"] .journey-card{text-align:left}
+html[lang="en"] .welcome-actions button span{margin-right:0;margin-left:8px}
+@media(max-width:950px){.hero-orbit{width:145px;height:145px;margin:0 8px}.orbit-core{inset:43px}.journey-grid{gap:9px}}
+@media(max-width:680px){.welcome{display:block}.hero-orbit{display:none}.journey-grid{grid-template-columns:1fr}.journey-card{padding:13px}.welcome-actions button{padding:9px 12px}}
