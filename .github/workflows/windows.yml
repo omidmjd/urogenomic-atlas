@@ -13,20 +13,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Create Electron wrapper
+          cache: npm
+      - name: Create Electron package
         shell: pwsh
         run: |
           @'
-          {"name":"urogenomic-atlas","version":"0.1.0","private":true,"description":"UrogenomicAtlas desktop research prototype","main":"main.cjs","scripts":{"dist":"electron-builder --win portable"},"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8"},"build":{"appId":"org.urogenomicatlas.desktop","productName":"UrogenomicAtlas","files":["index.html","main.cjs","package.json"],"win":{"target":["portable"]}}}
+          {"name":"urogenomic-atlas","version":"0.2.0","private":true,"description":"UrogenomicAtlas desktop research prototype","main":"main.cjs","scripts":{"dist":"electron-builder --win portable"},"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8"},"build":{"appId":"org.urogenomicatlas.desktop","productName":"UrogenomicAtlas","files":["index.html","app.js","styles.css","data/**/*","docs/**/*","main.cjs","package.json"],"win":{"target":["portable"]}}}
           '@ | Set-Content package.json
           @'
           const {app,BrowserWindow}=require('electron');
           const path=require('path');
-          function createWindow(){const win=new BrowserWindow({width:1400,height:900,minWidth:900,minHeight:650,backgroundColor:'#f4faf6',webPreferences:{contextIsolation:true}});win.loadFile(path.join(__dirname,'index.html'));}
+          function createWindow(){const win=new BrowserWindow({width:1440,height:950,minWidth:900,minHeight:650,backgroundColor:'#f4f8f5',webPreferences:{contextIsolation:true,nodeIntegration:false}});win.loadFile(path.join(__dirname,'index.html'));}
           app.whenReady().then(createWindow);
           app.on('window-all-closed',()=>{if(process.platform!=='darwin')app.quit();});
           '@ | Set-Content main.cjs
-      - run: npm install
+      - run: npm install --no-audit --no-fund
       - run: npm run dist
       - uses: actions/upload-artifact@v4
         with:
