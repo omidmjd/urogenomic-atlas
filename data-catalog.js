@@ -3662,6 +3662,756 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "PubMed"
       ]
+    },
+    {
+      "symbol": "TMPRSS2",
+      "name": "transmembrane serine protease 2",
+      "domains": [
+        "prostate_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Prostate adenocarcinoma; recurrent TMPRSS2–ERG fusion",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "ERG",
+      "name": "ETS transcription factor ERG",
+      "domains": [
+        "prostate_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Prostate adenocarcinoma; ETS-family fusion oncogene",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "NKX3-1",
+      "name": "NK3 homeobox 1",
+      "domains": [
+        "prostate_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Prostate lineage marker and tumor-suppressor context",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "NBN",
+      "name": "nibrin",
+      "domains": [
+        "prostate_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Prostate cancer DNA-damage response / hereditary cancer susceptibility context",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "RAD51C",
+      "name": "RAD51 paralog C",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "DNA repair; hereditary cancer susceptibility and selected tumor HRD context",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "RAD51B",
+      "name": "RAD51 paralog B",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "DNA repair; selected genomic instability contexts",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "ATR",
+      "name": "ATR serine/threonine kinase",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "DNA replication stress and DNA-damage response across urologic tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "CHEK1",
+      "name": "checkpoint kinase 1",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "DNA-damage response and replication stress",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "BARD1",
+      "name": "BRCA1 associated RING domain 1",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Homologous recombination repair; hereditary cancer susceptibility context",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "ARID1A",
+      "name": "AT-rich interaction domain 1A",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Chromatin remodeling; recurrent somatic alterations in urothelial and renal tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "KMT2D",
+      "name": "lysine methyltransferase 2D",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Chromatin remodeling; recurrent somatic alteration in urothelial tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "PIK3CA",
+      "name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "PI3K pathway alteration in urothelial and penile cancers",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "TERT",
+      "name": "telomerase reverse transcriptase",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Promoter mutations and telomerase activation in urothelial carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "ERBB3",
+      "name": "erb-b2 receptor tyrosine kinase 3",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Receptor signaling alterations in selected urothelial tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "STAG2",
+      "name": "stromal antigen 2",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Recurrent chromosomal cohesion gene alteration in urothelial carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "NFE2L2",
+      "name": "NFE2 like bZIP transcription factor 2",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Oxidative stress response pathway; recurrent alterations in urothelial carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "KEAP1",
+      "name": "kelch like ECH associated protein 1",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Regulator of NRF2 oxidative stress signaling in urothelial tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "TFE3",
+      "name": "transcription factor binding to IGHM enhancer 3",
+      "domains": [
+        "renal_cell_carcinoma",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "MiT family translocation-associated renal cell carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "TFEB",
+      "name": "transcription factor EB",
+      "domains": [
+        "renal_cell_carcinoma",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "MiT family translocation-associated renal cell carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "ELOC",
+      "name": "elongin C",
+      "domains": [
+        "renal_cell_carcinoma",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Rare hereditary and somatic clear-cell renal carcinoma pathway context",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "KDM5C",
+      "name": "lysine demethylase 5C",
+      "domains": [
+        "renal_cell_carcinoma",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Chromatin regulation; recurrent somatic alteration in clear-cell renal carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "EPAS1",
+      "name": "endothelial PAS domain protein 1",
+      "domains": [
+        "renal_cell_carcinoma",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "HIF-2 alpha signaling; renal tumor and oxygen-sensing pathway",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "BRAF",
+      "name": "B-Raf proto-oncogene serine/threonine kinase",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Selected somatic driver context in testicular and penile tumors; uncommon and histology-dependent",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "KRAS",
+      "name": "KRAS proto-oncogene GTPase",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Selected somatic driver in subsets of urologic tumors; uncommon and histology-dependent",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "HRAS",
+      "name": "HRas proto-oncogene GTPase",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "RAS pathway alteration in selected urothelial and penile cancers",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "NOTCH1",
+      "name": "notch receptor 1",
+      "domains": [
+        "penile_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Squamous differentiation and tumor-suppressor context in penile squamous carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "FAT1",
+      "name": "FAT atypical cadherin 1",
+      "domains": [
+        "penile_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Cell adhesion and Hippo pathway; reported somatic alterations in penile squamous carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "CCND1",
+      "name": "cyclin D1",
+      "domains": [
+        "penile_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Cell-cycle pathway amplification in subsets of penile squamous carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "CDKN2A",
+      "name": "cyclin dependent kinase inhibitor 2A",
+      "domains": [
+        "urologic_cancers",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Cell-cycle regulation; recurrent somatic loss in urothelial and penile tumors",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
+    },
+    {
+      "symbol": "EP300",
+      "name": "E1A binding protein p300",
+      "domains": [
+        "urothelial_cancer",
+        "cancer_genomics"
+      ],
+      "pathways": [
+        "DNA_damage_response",
+        "cell_cycle",
+        "oncogenic_signaling"
+      ],
+      "cancer_association": {
+        "context": "Chromatin regulation; recurrent somatic alterations in urothelial carcinoma",
+        "evidence_type": "somatic tumor association / molecular pathway context",
+        "clinical_use": "Not a standalone diagnostic or treatment-selection biomarker; assess tumor type, variant class, assay, current guideline and regulatory label."
+      },
+      "evidence_level": "tumor_association_context",
+      "clinical_note": "This record describes a tumor association or pathway context. It does not establish a germline cancer predisposition, actionable biomarker status, or treatment indication.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Cancer Genome Atlas / tumor-specific literature"
+      ]
     }
   ],
   "conditions": [
@@ -5319,5 +6069,6 @@ window.UROGENOMIC_DATA = {
     }
   ],
   "gene_extension_note": "Additional motile-cilia/flagellar and spermatogenesis genes added as curated associations. PCD gene validity does not imply every affected male is infertile; fertility phenotype and variant evidence must be assessed separately.",
-  "gene_evidence_note": "Review-level grades reflect a published systematic assessment of gene–disease relationships searched through 2024-09-24. These are not ACMG/AMP classifications of individual variants; update with later evidence and expert curation."
+  "gene_evidence_note": "Review-level grades reflect a published systematic assessment of gene–disease relationships searched through 2024-09-24. These are not ACMG/AMP classifications of individual variants; update with later evidence and expert curation.",
+  "cancer_gene_note": "Cancer-associated genes are separated into somatic tumor biology and germline predisposition. A somatic association alone must not be interpreted as hereditary risk or a therapy indication."
 };
