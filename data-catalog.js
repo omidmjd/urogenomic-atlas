@@ -2816,6 +2816,852 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "PubMed"
       ]
+    },
+    {
+      "symbol": "ACTL7A",
+      "name": "actin like 7A",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Fertilization failure",
+        "inheritance": "AR",
+        "cytoband": "9q31.3",
+        "omim": "620499",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "BCORL1",
+      "name": "BCL6 corepressor like 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Oligoasthenoteratozoospermia",
+        "inheritance": "XL",
+        "cytoband": "Xq26.1",
+        "omim": "300688",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DMC1",
+      "name": "DNA meiotic recombinase 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AR",
+        "cytoband": "22q13.1",
+        "omim": "602721",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "KASH5",
+      "name": "KASH domain containing 5",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AR",
+        "cytoband": "19q13.33",
+        "omim": "620547",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "MSH4",
+      "name": "mutS homolog 4",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AR",
+        "cytoband": "1p31.1",
+        "omim": "108420",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PLK4",
+      "name": "polo like kinase 4",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AD",
+        "cytoband": "4q28.1",
+        "omim": "NA",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PMFBP1",
+      "name": "polyamine modulated factor 1 binding protein 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Acephalic spermatozoa",
+        "inheritance": "AR",
+        "cytoband": "16q22.2",
+        "omim": "618112",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RHOXF1",
+      "name": "Rhox homeobox family member 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Oligozoospermia",
+        "inheritance": "XL",
+        "cytoband": "Xq24",
+        "omim": "NA",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RXFP2",
+      "name": "relaxin family peptide receptor 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AR",
+        "cytoband": "13q13.1",
+        "omim": "NA",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SLC9A3",
+      "name": "solute carrier family 9 member A3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Congenital bilateral absence of the vas deferens",
+        "inheritance": "AR",
+        "cytoband": "5p15.33",
+        "omim": "182307",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "STAG3",
+      "name": "stromal antigen 3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "AR",
+        "cytoband": "7q22.1",
+        "omim": "619672",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TDRD9",
+      "name": "tudor domain containing 9",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Oligozoospermia",
+        "inheritance": "AR",
+        "cytoband": "14q32.33",
+        "omim": "618110",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TSGA10",
+      "name": "testis specific 10",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Acephalic spermatozoa",
+        "inheritance": "AR",
+        "cytoband": "2q11.2",
+        "omim": "617961",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "USP26",
+      "name": "ubiquitin specific peptidase 26",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Oligozoospermia",
+        "inheritance": "XL",
+        "cytoband": "Xq26.2",
+        "omim": "301101",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ZMYND15",
+      "name": "zinc finger MYND-type containing 15",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Oligoasthenoteratozoospermia",
+        "inheritance": "AR",
+        "cytoband": "17p13.2",
+        "omim": "615842",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ADCY10",
+      "name": "adenylate cyclase 10",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Primary ciliary dyskinesia / asthenozoospermia",
+        "inheritance": "AD",
+        "cytoband": "1q24.2",
+        "omim": "143870",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ARL2BP",
+      "name": "ADP ribosylation factor like GTPase 2 binding protein",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenozoospermia and retinitis pigmentosa",
+        "inheritance": "AR",
+        "cytoband": "16q13",
+        "omim": "615434",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CDC14A",
+      "name": "cell division cycle 14A",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Hearing impairment-infertility male syndrome",
+        "inheritance": "AR",
+        "cytoband": "1p21.2",
+        "omim": "608653",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RSPH3",
+      "name": "radial spoke head component 3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Primary ciliary dyskinesia",
+        "inheritance": "AR",
+        "cytoband": "6q25.3",
+        "omim": "616481",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "AMH",
+      "name": "anti-Mullerian hormone",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Persistent Müllerian duct syndrome",
+        "inheritance": "AR",
+        "cytoband": "19p13.3",
+        "omim": "261550",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "AMHR2",
+      "name": "anti-Müllerian hormone receptor type 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Persistent Müllerian duct syndrome",
+        "inheritance": "AR",
+        "cytoband": "12q13.13",
+        "omim": "261550",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CHD7",
+      "name": "chromodomain helicase DNA binding protein 7",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Hypogonadotropic hypogonadism / CHARGE syndrome",
+        "inheritance": "AD",
+        "cytoband": "8q12.2",
+        "omim": "612370",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CYP19A1",
+      "name": "cytochrome P450 family 19 subfamily A member 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Aromatase deficiency",
+        "inheritance": "AR",
+        "cytoband": "15q21.2",
+        "omim": "613546",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DHH",
+      "name": "desert hedgehog",
+      "domains": [
+        "male_infertility",
+        "sex_development"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "46,XY disorder of sex development",
+        "inheritance": "AR",
+        "cytoband": "12q13.12",
+        "omim": "233420",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FGFR1",
+      "name": "fibroblast growth factor receptor 1",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Kallmann syndrome / hypogonadotropic hypogonadism",
+        "inheritance": "AD",
+        "cytoband": "8p11.23",
+        "omim": "147950",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "KISS1R",
+      "name": "KISS1 receptor",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Hypogonadotropic hypogonadism",
+        "inheritance": "AR",
+        "cytoband": "19p13.3",
+        "omim": "614837",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "MAP3K1",
+      "name": "mitogen-activated protein kinase kinase kinase 1",
+      "domains": [
+        "male_infertility",
+        "sex_development"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "46,XY disorder of sex development",
+        "inheritance": "AD",
+        "cytoband": "5q11.2",
+        "omim": "613762",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "NR0B1",
+      "name": "nuclear receptor subfamily 0 group B member 1",
+      "domains": [
+        "male_infertility",
+        "sex_development"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "46,XY disorder of sex development / adrenal hypoplasia",
+        "inheritance": "XL",
+        "cytoband": "Xp21.2",
+        "omim": "300018",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PROKR2",
+      "name": "prokineticin receptor 2",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Kallmann syndrome / hypogonadotropic hypogonadism",
+        "inheritance": "AD",
+        "cytoband": "20p12.3",
+        "omim": "244200",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SEMA3A",
+      "name": "semaphorin 3A",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Hypogonadotropic hypogonadism",
+        "inheritance": "AD",
+        "cytoband": "7q21.11",
+        "omim": "614897",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SOX10",
+      "name": "SRY-box transcription factor 10",
+      "domains": [
+        "male_infertility",
+        "reproductive_endocrine"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "reproductive_endocrine"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Hypogonadotropic hypogonadism / Waardenburg syndrome",
+        "inheritance": "AD",
+        "cytoband": "22q13.1",
+        "omim": "613266",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published monogenic gene–disease validity assessment; not classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Gene–disease association and phenotype are taken from the 2025 systematic review. Clinical interpretation requires phenotype matching, inheritance review, segregation and variant classification; do not infer treatment eligibility from gene name.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
     }
   ],
   "conditions": [
@@ -4473,5 +5319,5 @@ window.UROGENOMIC_DATA = {
     }
   ],
   "gene_extension_note": "Additional motile-cilia/flagellar and spermatogenesis genes added as curated associations. PCD gene validity does not imply every affected male is infertile; fertility phenotype and variant evidence must be assessed separately.",
-  "gene_evidence_note": "Evidence grades are review-level gene–disease validity summaries, not ACMG/AMP classifications of individual variants. Review searched literature through 2024-09-24 and may not reflect later evidence."
+  "gene_evidence_note": "Review-level grades reflect a published systematic assessment of gene–disease relationships searched through 2024-09-24. These are not ACMG/AMP classifications of individual variants; update with later evidence and expert curation."
 };
