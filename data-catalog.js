@@ -1,4 +1,3 @@
-/* Curated research catalogue; verify live labels and trial records before clinical use. */
 window.UROGENOMIC_DATA = {
   "genes": [
     {
@@ -2404,6 +2403,110 @@ window.UROGENOMIC_DATA = {
       "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=male+infertility+gene+therapy",
       "status": "Research query; not an approved fertility gene-therapy list",
       "note": "Preclinical concepts are not clinical treatment. Verify human study status and ethics approvals."
+    },
+    {
+      "id": "NCT02987543",
+      "label": "PROfound · Olaparib vs enzalutamide/abiraterone",
+      "topic": "Metastatic castration-resistant prostate cancer with qualifying HRR alterations",
+      "nct_id": "NCT02987543",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2023-10-06",
+      "interventions": [
+        "Olaparib",
+        "Enzalutamide",
+        "Abiraterone acetate"
+      ],
+      "conditions": [
+        "Metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02987543",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02987543",
+      "note": "Randomized Phase 3 study in patients with qualifying homologous-recombination repair gene alterations after prior new hormonal agent. Study completed; verify subgroup and indication details in the registry."
+    },
+    {
+      "id": "NCT02200614",
+      "label": "ARAMIS · Darolutamide in nmCRPC",
+      "topic": "High-risk non-metastatic castration-resistant prostate cancer",
+      "nct_id": "NCT02200614",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2022-06-28",
+      "interventions": [
+        "Darolutamide",
+        "Placebo"
+      ],
+      "conditions": [
+        "Non-metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT02200614",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02200614",
+      "note": "Randomized Phase 3 ARAMIS study. This is a completed pivotal trial record, not an indicator that the trial is recruiting."
+    },
+    {
+      "id": "NCT02489318",
+      "label": "TITAN · Apalutamide plus ADT",
+      "topic": "Metastatic hormone-sensitive prostate cancer",
+      "nct_id": "NCT02489318",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-06-05",
+      "interventions": [
+        "Apalutamide",
+        "Androgen deprivation therapy",
+        "Placebo"
+      ],
+      "conditions": [
+        "Metastatic hormone-sensitive prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02489318",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02489318",
+      "note": "The registry snapshot reports active, not recruiting. This status describes study follow-up and does not mean new participants can enroll."
+    },
+    {
+      "id": "NCT03511664",
+      "label": "VISION · 177Lu-PSMA-617",
+      "topic": "PSMA-positive metastatic castration-resistant prostate cancer",
+      "nct_id": "NCT03511664",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2025-01-13",
+      "interventions": [
+        "177Lu-PSMA-617",
+        "Best supportive / standard of care"
+      ],
+      "conditions": [
+        "PSMA-positive metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT03511664",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT03511664",
+      "note": "Randomized Phase 3 VISION study; eligibility required PSMA-positive disease by imaging. Completed; not a recruiting study."
+    },
+    {
+      "id": "NCT03390504",
+      "label": "THOR · Erdafitinib in FGFR-altered urothelial cancer",
+      "topic": "Advanced urothelial cancer with selected FGFR aberrations",
+      "nct_id": "NCT03390504",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-09-25",
+      "interventions": [
+        "Erdafitinib",
+        "Docetaxel",
+        "Vinflunine",
+        "Pembrolizumab"
+      ],
+      "conditions": [
+        "Advanced urothelial cancer"
+      ],
+      "results_status": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT03390504",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT03390504",
+      "note": "The registry snapshot reports active, not recruiting; this is a biomarker-selected Phase 3 study. Verify the precise FGFR alteration criteria and cohort."
     }
   ],
   "drugRecords": [
@@ -2855,6 +2958,112 @@ window.UROGENOMIC_DATA = {
         "fda": "https://www.accessdata.fda.gov/scripts/cder/daf/",
         "ema": "https://www.ema.europa.eu/en/medicines"
       }
+    }
+  ],
+  "clinicalTrials": [
+    {
+      "id": "NCT02987543",
+      "label": "PROfound · Olaparib vs enzalutamide/abiraterone",
+      "topic": "Metastatic castration-resistant prostate cancer with qualifying HRR alterations",
+      "nct_id": "NCT02987543",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2023-10-06",
+      "interventions": [
+        "Olaparib",
+        "Enzalutamide",
+        "Abiraterone acetate"
+      ],
+      "conditions": [
+        "Metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02987543",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02987543",
+      "note": "Randomized Phase 3 study in patients with qualifying homologous-recombination repair gene alterations after prior new hormonal agent. Study completed; verify subgroup and indication details in the registry."
+    },
+    {
+      "id": "NCT02200614",
+      "label": "ARAMIS · Darolutamide in nmCRPC",
+      "topic": "High-risk non-metastatic castration-resistant prostate cancer",
+      "nct_id": "NCT02200614",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2022-06-28",
+      "interventions": [
+        "Darolutamide",
+        "Placebo"
+      ],
+      "conditions": [
+        "Non-metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT02200614",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02200614",
+      "note": "Randomized Phase 3 ARAMIS study. This is a completed pivotal trial record, not an indicator that the trial is recruiting."
+    },
+    {
+      "id": "NCT02489318",
+      "label": "TITAN · Apalutamide plus ADT",
+      "topic": "Metastatic hormone-sensitive prostate cancer",
+      "nct_id": "NCT02489318",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-06-05",
+      "interventions": [
+        "Apalutamide",
+        "Androgen deprivation therapy",
+        "Placebo"
+      ],
+      "conditions": [
+        "Metastatic hormone-sensitive prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02489318",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT02489318",
+      "note": "The registry snapshot reports active, not recruiting. This status describes study follow-up and does not mean new participants can enroll."
+    },
+    {
+      "id": "NCT03511664",
+      "label": "VISION · 177Lu-PSMA-617",
+      "topic": "PSMA-positive metastatic castration-resistant prostate cancer",
+      "nct_id": "NCT03511664",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2025-01-13",
+      "interventions": [
+        "177Lu-PSMA-617",
+        "Best supportive / standard of care"
+      ],
+      "conditions": [
+        "PSMA-positive metastatic castration-resistant prostate cancer"
+      ],
+      "results_status": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT03511664",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT03511664",
+      "note": "Randomized Phase 3 VISION study; eligibility required PSMA-positive disease by imaging. Completed; not a recruiting study."
+    },
+    {
+      "id": "NCT03390504",
+      "label": "THOR · Erdafitinib in FGFR-altered urothelial cancer",
+      "topic": "Advanced urothelial cancer with selected FGFR aberrations",
+      "nct_id": "NCT03390504",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-09-25",
+      "interventions": [
+        "Erdafitinib",
+        "Docetaxel",
+        "Vinflunine",
+        "Pembrolizumab"
+      ],
+      "conditions": [
+        "Advanced urothelial cancer"
+      ],
+      "results_status": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT03390504",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=NCT03390504",
+      "note": "The registry snapshot reports active, not recruiting; this is a biomarker-selected Phase 3 study. Verify the precise FGFR alteration criteria and cohort."
     }
   ]
 };
