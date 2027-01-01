@@ -653,6 +653,306 @@
         "ClinGen",
         "PubMed"
       ]
+    },
+    {
+      "symbol": "CFAP251",
+      "name": "cilia and flagella associated protein 251",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Multiple morphological abnormalities of the sperm flagella (MMAF)",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Biallelic loss-of-function variants have been reported in men with MMAF; also known as WDR66. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "FSIP2",
+      "name": "fibrous sheath interacting protein 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "MMAF / sperm flagellar structural defects",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Recurrent biallelic variants reported in MMAF cohorts; evidence supports a role in fibrous-sheath and flagellar development. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "SEPTIN12",
+      "name": "septin 12",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Spermatogenic failure / sperm morphology defects",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Human reports associate variants with sperm abnormalities; inheritance and penetrance require case-level interpretation. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "CFAP65",
+      "name": "cilia and flagella associated protein 65",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "MMAF",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Biallelic variants have been reported in MMAF cohorts; phenotype and variant evidence must be reviewed. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "CFAP47",
+      "name": "cilia and flagella associated protein 47",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenoteratozoospermia",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Reported human variants are associated with combined sperm motility and morphology abnormalities. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "CFAP58",
+      "name": "cilia and flagella associated protein 58",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenozoospermia / flagellar defects",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Human variants have been reported with axonemal and mitochondrial-sheath abnormalities. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "CFAP70",
+      "name": "cilia and flagella associated protein 70",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "candidate_gene_association",
+      "gene_disease_evidence": {
+        "grade": "candidate",
+        "phenotype": "Asthenoteratozoospermia / flagellar defects",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Reported in selected human cohorts; independent validation and gene–disease curation remain important. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "SUN5",
+      "name": "Sad1 and UNC84 domain containing 5",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "strong_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Acephalic spermatozoa syndrome",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Biallelic variants are associated with head-tail coupling defects and acephalic spermatozoa. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "DNAH7",
+      "name": "dynein axonemal heavy chain 7",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "MMAF / sperm flagellar defects",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Recent evidence reviews report human infertility association; interpret as phenotype-specific, not a universal diagnostic gene. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "DNAH10",
+      "name": "dynein axonemal heavy chain 10",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "candidate_gene_association",
+      "gene_disease_evidence": {
+        "grade": "candidate",
+        "phenotype": "MMAF / asthenoteratozoospermia",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Reported in human cohorts; the evidence remains less mature than established monogenic causes. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "DNAH12",
+      "name": "dynein axonemal heavy chain 12",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "candidate_gene_association",
+      "gene_disease_evidence": {
+        "grade": "candidate",
+        "phenotype": "MMAF / sperm morphology abnormalities",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Reported in selected cohorts; requires independent replication and variant-level assessment. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "MNS1",
+      "name": "meiosis specific nuclear structural 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenoteratozoospermia",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Human biallelic variant reports and functional studies support a sperm flagellar role. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
+    },
+    {
+      "symbol": "ARMC2",
+      "name": "armadillo repeat containing 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "spermiogenesis"
+      ],
+      "evidence_level": "moderate_gene_disease_evidence",
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "MMAF",
+        "scope": "Human male infertility literature; evidence grade is a literature-review summary, not a clinical variant classification."
+      },
+      "clinical_note": "Included among genes with moderate-or-higher evidence in recent systematic assessment of monogenic male infertility. Do not use gene presence alone to diagnose infertility or select treatment; assess phenotype, inheritance, variant classification, segregation and current expert curation.",
+      "sources": [
+        "NCBI Gene",
+        "PubMed",
+        "Systematic review of monogenic male infertility"
+      ]
     }
-  ]
+  ],
+  "evidence_note": "Gene evidence grades summarize published gene–phenotype literature and are not equivalent to ACMG variant classification or ClinGen definitive validity. Candidate genes must not be treated as established diagnostic findings."
 }
