@@ -1,34 +1,20 @@
 # UrogenomicAtlas
 
-An evidence-aware research atlas for human genomics, urologic disease, and male reproductive health.
+Persian-first research prototype for human genomics, urologic disease and male infertility.
 
-## Current status: starter prototype (v0.1)
-- Static responsive web interface with navigation and searchable seed gene catalogue.
-- Disease domains, male infertility phenotypes, therapy classes, and authoritative data-source links.
-- Green, low-contrast visual theme.
-- No patient-level diagnosis, variant pathogenicity assertion, or treatment recommendation is generated.
-- Seed records are illustrative and incomplete; this is **not** a comprehensive genome or disease database.
+- Responsive RTL web interface; searchable curated seed catalogue.
+- GRCh38 framework; 32 illustrative genes, selected phenotypes, pathways and therapy categories.
+- Experimental gene therapy and germline editing explicitly separated from established care.
+- Not a clinical diagnostic or treatment decision system; records are incomplete and require source-level verification.
 
-## Run locally
-Open `index.html` in a modern browser. No server or dependency installation is required.
+## Web
+Open `index.html` locally. GitHub Pages workflow deploys the static app after Pages is enabled in repository settings.
 
-## Windows desktop package
-The GitHub Actions workflow builds a Windows portable Electron package and uploads it as an artifact. Download it from the Actions run's Artifacts section. It is not an installer until a signed installer workflow is added.
+## Windows
+Electron wrapper: `electron/main.cjs`. On Windows with Node.js 20+: `npm install && npm run dist:win`. GitHub Actions builds a Windows NSIS installer and uploads it as an artifact.
 
-## Web deployment
-Enable GitHub Pages in repository Settings → Pages → Build and deployment → GitHub Actions. The deploy workflow publishes the static site on pushes to `main`.
-
-## Planned data architecture
-- Genome assembly: GRCh38; retain assembly and annotation release on every genomic coordinate.
-- Gene/transcript/variant: Ensembl, NCBI, ClinVar, ClinGen.
-- Disease/phenotype: OMIM and Orphanet subject to their access/licensing terms.
-- Pathways: Reactome and KEGG subject to their terms.
-- Drugs and evidence: FDA, EMA, ChEMBL, DrugBank (licensed access where required).
-- Trials: ClinicalTrials.gov.
-- Every assertion should store source, accession, version/date, evidence level, review status, and provenance.
+## Planned integrations
+Ensembl, NCBI, ClinVar, ClinGen, OMIM, Orphanet, Reactome, KEGG, ClinicalTrials.gov, FDA and EMA. Imported data must preserve accession, release, date, license, assembly, transcript and evidence provenance.
 
 ## Evidence policy
-Separate regulatory-approved/guideline-supported care from clinical trials and preclinical research. A drug's approval is indication- and jurisdiction-specific. Do not use this prototype to make clinical decisions.
-
-## License
-No license has been assigned yet. Add one only after deciding the intended reuse terms.
+Approval is indication- and jurisdiction-specific. Separate regulatory-approved/guideline-supported care, clinical trials and preclinical research. Never infer pathogenicity from gene membership alone.
