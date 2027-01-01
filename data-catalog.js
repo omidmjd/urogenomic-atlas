@@ -1217,6 +1217,228 @@ window.UROGENOMIC_DATA = {
       "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
     }
   ],
+    {
+      "id": "bph-luts-drugs",
+      "label": "BPH / LUTS · established medicines",
+      "examples": [
+        "tamsulosin",
+        "alfuzosin",
+        "silodosin",
+        "doxazosin",
+        "terazosin",
+        "finasteride",
+        "dutasteride",
+        "tadalafil",
+        "mirabegron",
+        "vibegron",
+        "tamsulosin + dutasteride",
+        "tamsulosin + solifenacin"
+      ],
+      "status": "Established guideline-supported options; choice depends on prostate size, symptoms, comorbidities and local label",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline",
+      "sources": [
+        "AUA BPH Guideline",
+        "EAU Guidelines"
+      ],
+      "note": "These are approved/established drug classes in many jurisdictions; exact authorization and combinations vary by country."
+    },
+    {
+      "id": "overactive-bladder-drugs",
+      "label": "Overactive bladder · established medicines",
+      "examples": [
+        "oxybutynin",
+        "tolterodine",
+        "fesoterodine",
+        "solifenacin",
+        "darifenacin",
+        "trospium",
+        "mirabegron",
+        "vibegron"
+      ],
+      "status": "Established pharmacologic options; antimuscarinic or beta-3 agonist",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/idiopathic-overactive-bladder",
+      "sources": [
+        "AUA/SUFU OAB Guideline"
+      ],
+      "note": "Treatment choice depends on cognition, blood pressure, retention risk, adverse effects and patient factors."
+    },
+    {
+      "id": "erectile-dysfunction-drugs",
+      "label": "Erectile dysfunction · established medicines",
+      "examples": [
+        "sildenafil",
+        "tadalafil",
+        "vardenafil",
+        "avanafil",
+        "alprostadil intracavernosal",
+        "alprostadil intraurethral",
+        "papaverine + phentolamine (intracavernosal)"
+      ],
+      "status": "Established therapies; authorization and formulation vary",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/erectile-dysfunction-(ed)-guideline",
+      "sources": [
+        "AUA Erectile Dysfunction Guideline"
+      ],
+      "note": "Not all options are oral drugs; intracavernosal and intraurethral therapies require specialist instruction."
+    },
+    {
+      "id": "urolithiasis-drugs",
+      "label": "Urolithiasis · medical prevention and expulsion",
+      "examples": [
+        "potassium citrate",
+        "sodium bicarbonate",
+        "allopurinol",
+        "thiazide / thiazide-like diuretics",
+        "tamsulosin (medical expulsive therapy in selected stones)",
+        "tiopronin",
+        "penicillamine"
+      ],
+      "status": "Established for selected stone types and metabolic profiles",
+      "url": "https://uroweb.org/guidelines/urolithiasis",
+      "sources": [
+        "EAU Urolithiasis Guideline"
+      ],
+      "note": "Therapy must be matched to stone composition, urine chemistry, renal function and guideline indications."
+    },
+    {
+      "id": "urinary-infection-drugs",
+      "label": "Urologic infections · established antimicrobial agents",
+      "examples": [
+        "nitrofurantoin",
+        "trimethoprim-sulfamethoxazole",
+        "fosfomycin",
+        "pivmecillinam",
+        "cephalexin",
+        "amoxicillin-clavulanate",
+        "ciprofloxacin",
+        "levofloxacin",
+        "ceftriaxone",
+        "gentamicin",
+        "ertapenem",
+        "meropenem"
+      ],
+      "status": "Established agents; selection is culture-, resistance-, site- and patient-specific",
+      "url": "https://uroweb.org/guidelines/urological-infections",
+      "sources": [
+        "EAU Urological Infections Guideline"
+      ],
+      "note": "This is a reference list, not a recommendation for empiric use. Avoid fluoroquinolones or other agents where resistance, safety warnings or guidelines advise against them."
+    },
+    {
+      "id": "hypogonadism-drugs",
+      "label": "Male hypogonadism · endocrine medicines",
+      "examples": [
+        "testosterone gel",
+        "testosterone enanthate",
+        "testosterone cypionate",
+        "testosterone undecanoate",
+        "hCG",
+        "recombinant FSH",
+        "human menopausal gonadotropin",
+        "cabergoline (hyperprolactinemia)",
+        "bromocriptine (hyperprolactinemia)"
+      ],
+      "status": "Established for defined endocrine diagnoses; testosterone is not a fertility treatment",
+      "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health",
+      "sources": [
+        "EAU Sexual and Reproductive Health Guideline"
+      ],
+      "note": "In men seeking fertility, exogenous testosterone can suppress spermatogenesis; hCG/FSH are used in selected hypogonadotropic hypogonadism."
+    },
+    {
+      "id": "male-infertility-offlabel",
+      "label": "Male infertility · off-label / uncertain-evidence medicines",
+      "examples": [
+        "clomiphene citrate",
+        "enclomiphene (investigational in some jurisdictions)",
+        "tamoxifen",
+        "anastrozole",
+        "letrozole",
+        "testolactone",
+        "pentoxifylline",
+        "coenzyme Q10",
+        "L-carnitine",
+        "N-acetylcysteine",
+        "selenium",
+        "zinc"
+      ],
+      "status": "Mixed evidence; many are off-label or not routinely recommended",
+      "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility",
+      "sources": [
+        "EAU Male Infertility Guideline"
+      ],
+      "note": "Do not classify supplements or SERMs as proven fertility treatments. EAU advises against routine use of antioxidants, SERMs and aromatase inhibitors for idiopathic infertility; assess specific phenotype and evidence."
+    },
+    {
+      "id": "testicular-penile-regimens",
+      "label": "Testicular and penile cancers · established systemic agents",
+      "examples": [
+        "bleomycin",
+        "etoposide",
+        "cisplatin",
+        "carboplatin",
+        "ifosfamide",
+        "paclitaxel",
+        "docetaxel",
+        "5-fluorouracil",
+        "methotrexate",
+        "vinblastine",
+        "oxaliplatin"
+      ],
+      "status": "Established agents in selected histology- and stage-specific regimens; some penile uses are off-label",
+      "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+      "sources": [
+        "NCI Testicular Cancer PDQ",
+        "NCI Penile Cancer PDQ"
+      ],
+      "note": "Regimens and combinations differ by histology, risk group, stage and treatment line."
+    },
+    {
+      "id": "uro-oncology-trials-2026",
+      "label": "Named investigational genitourinary oncology studies · registry snapshot",
+      "examples": [
+        "CA-4948 + pembrolizumab (Phase 1; urothelial cancer)",
+        "bevacizumab + erlotinib + atezolizumab (Phase 2; papillary RCC / HLRCC)",
+        "lutetium Lu 177 dotatate (Phase 2; neuroendocrine-differentiated prostate cancer)",
+        "botensilimab + balstilimab (pilot Phase 2; clear-cell RCC)",
+        "enzomenib (Phase 2; metastatic castration-resistant prostate cancer)",
+        "triapine + lutetium-177 PSMA-617 (Phase 2; mCRPC)"
+      ],
+      "status": "Investigational; phase labels reflect NCI ETCTN open-trial snapshot dated 12 October 2026 and must be rechecked for current recruitment/status",
+      "url": "https://dctd.cancer.gov/research/networks/etctn/gu-trials.pdf",
+      "sources": [
+        "NCI ETCTN Genitourinary Cancer Trials (12 Oct 2026)",
+        "ClinicalTrials.gov"
+      ],
+      "note": "These are examples of named protocols, not a complete global pipeline. Trial phase, recruiting status, eligibility and results can change; consult the linked protocol and NCT record."
+    },
+    {
+      "id": "research-pipeline-classes",
+      "label": "Investigational drug classes · phase varies by compound",
+      "examples": [
+        "next-generation androgen receptor degraders (PROTACs)",
+        "next-generation PSMA radioligands",
+        "alpha-emitting PSMA radioligands",
+        "DNA damage response inhibitors (ATR / WEE1 / DNA-PK)",
+        "next-generation PARP inhibitor combinations",
+        "FGFR inhibitors and resistance-overcoming combinations",
+        "HIF-2α inhibitor combinations",
+        "novel antibody-drug conjugates (Nectin-4 / HER2 / TROP2)",
+        "bispecific T-cell engagers",
+        "TIGIT / LAG-3 / novel checkpoint combinations",
+        "therapeutic cancer vaccines",
+        "oncolytic viral therapies",
+        "RNA therapeutics and gene-editing concepts"
+      ],
+      "status": "Preclinical to Phase 3 depending on the individual molecule and indication; no single phase can be assigned to a drug class",
+      "url": "https://clinicaltrials.gov/search?cond=Urologic%20Neoplasms",
+      "sources": [
+        "ClinicalTrials.gov",
+        "NCI",
+        "PubMed"
+      ],
+      "note": "Class-level research topics are not individual medicines. Each compound requires its own NCT record, phase, target, indication and results review."
+    },
   "studies": [
     {
       "id": "all-urologic-trials",
