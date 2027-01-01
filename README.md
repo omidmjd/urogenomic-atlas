@@ -3,9 +3,9 @@
 Persian-first, offline-capable research atlas for urologic oncology and male reproductive genomics.
 
 ## Current curated catalogue
-- 36 gene records
+- 77 curated gene records (expanded research seed; not exhaustive)
 - 10 disease / phenotype groups
-- 8 molecular pathways
+- 14 molecular pathways
 - 4 evidence-status groups
 
 This is a curated starter catalogue, **not** a complete annotation of all human genes or a clinical decision-support system. Gene membership alone does not establish pathogenicity, diagnosis, prognosis, or treatment eligibility.
