@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "source": "ClinicalTrials.gov public study records",
+  "snapshot_date": "2027-01-01",
+  "note": "Curated landmark examples only; not exhaustive. Recruitment status and record dates are snapshots and must be refreshed from the live registry before decisions.",
+  "records": [
+    {
+      "nct_id": "NCT02987543",
+      "acronym": "PROfound",
+      "drug": "olaparib",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2023-10-06",
+      "interventions": [
+        "Olaparib",
+        "Enzalutamide",
+        "Abiraterone acetate"
+      ],
+      "condition": "Metastatic castration-resistant prostate cancer with qualifying HRR alterations",
+      "results": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02987543"
+    },
+    {
+      "nct_id": "NCT02200614",
+      "acronym": "ARAMIS",
+      "drug": "darolutamide",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2022-06-28",
+      "interventions": [
+        "Darolutamide",
+        "Placebo"
+      ],
+      "condition": "High-risk non-metastatic castration-resistant prostate cancer",
+      "results": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT02200614"
+    },
+    {
+      "nct_id": "NCT02489318",
+      "acronym": "TITAN",
+      "drug": "apalutamide",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-06-05",
+      "interventions": [
+        "Apalutamide",
+        "Androgen deprivation therapy",
+        "Placebo"
+      ],
+      "condition": "Metastatic hormone-sensitive prostate cancer",
+      "results": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT02489318"
+    },
+    {
+      "nct_id": "NCT03511664",
+      "acronym": "VISION",
+      "drug": "177Lu-PSMA-617",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "last_update": "2025-01-13",
+      "interventions": [
+        "177Lu-PSMA-617",
+        "Best supportive / standard of care"
+      ],
+      "condition": "PSMA-positive metastatic castration-resistant prostate cancer",
+      "results": "Results posted",
+      "url": "https://clinicaltrials.gov/study/NCT03511664"
+    },
+    {
+      "nct_id": "NCT03390504",
+      "acronym": "THOR",
+      "drug": "erdafitinib",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "last_update": "2026-09-25",
+      "interventions": [
+        "Erdafitinib",
+        "Docetaxel",
+        "Vinflunine",
+        "Pembrolizumab"
+      ],
+      "condition": "Advanced urothelial cancer with selected FGFR aberrations",
+      "results": "Check registry for posted results",
+      "url": "https://clinicaltrials.gov/study/NCT03390504"
+    }
+  ]
+}
