@@ -1,13 +1,184 @@
 {
- "schema_version":"1.0",
- "pathways":[
-  {"id":"androgen-signaling","name":"Androgen receptor signaling","genes":["AR","SRD5A2","CYP17A1","HSD3B1"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"homologous-recombination","name":"Homologous recombination repair","genes":["BRCA1","BRCA2","PALB2","RAD51C","RAD51D"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"mismatch-repair","name":"Mismatch repair","genes":["MLH1","MSH2","MSH6","PMS2"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"pi3k-akt","name":"PI3K-AKT-mTOR signaling","genes":["PTEN","PIK3CA","AKT1","TSC1","TSC2"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"spermatogenesis","name":"Spermatogenesis and meiosis","genes":["TEX11","DMRT1","SPATA16","DPY19L2","SYCP3"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"sperm-motility","name":"Sperm flagellum and motility","genes":["CATSPER1","DNAH1","CFAP43","CFAP44"],"resource":"NCBI Gene / literature","url":"https://www.ncbi.nlm.nih.gov/gene/"},
-  {"id":"gonadotropin","name":"GnRH and gonadotropin signaling","genes":["GNRHR","FSHR","LHCGR","KISS1R"],"resource":"Reactome","url":"https://reactome.org/"},
-  {"id":"hypoxia","name":"VHL-HIF hypoxia signaling","genes":["VHL","EGLN1","EPAS1","HIF1A"],"resource":"Reactome","url":"https://reactome.org/"}
- ]
+  "schema_version": "1.0",
+  "pathways": [
+    {
+      "id": "androgen-signaling",
+      "name": "Androgen receptor signaling",
+      "genes": [
+        "AR",
+        "SRD5A2",
+        "CYP17A1",
+        "HSD3B1"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "homologous-recombination",
+      "name": "Homologous recombination repair",
+      "genes": [
+        "BRCA1",
+        "BRCA2",
+        "PALB2",
+        "RAD51C",
+        "RAD51D"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "mismatch-repair",
+      "name": "Mismatch repair",
+      "genes": [
+        "MLH1",
+        "MSH2",
+        "MSH6",
+        "PMS2"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "pi3k-akt",
+      "name": "PI3K-AKT-mTOR signaling",
+      "genes": [
+        "PTEN",
+        "PIK3CA",
+        "AKT1",
+        "TSC1",
+        "TSC2"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "spermatogenesis",
+      "name": "Spermatogenesis and meiosis",
+      "genes": [
+        "TEX11",
+        "DMRT1",
+        "SPATA16",
+        "DPY19L2",
+        "SYCP3"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "sperm-motility",
+      "name": "Sperm flagellum and motility",
+      "genes": [
+        "CATSPER1",
+        "DNAH1",
+        "CFAP43",
+        "CFAP44"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "gonadotropin",
+      "name": "GnRH and gonadotropin signaling",
+      "genes": [
+        "GNRHR",
+        "FSHR",
+        "LHCGR",
+        "KISS1R"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "hypoxia",
+      "name": "VHL-HIF hypoxia signaling",
+      "genes": [
+        "VHL",
+        "EGLN1",
+        "EPAS1",
+        "HIF1A"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "meiosis",
+      "name": "Meiosis and meiotic recombination",
+      "genes": [
+        "TEX11",
+        "TEX15",
+        "MEI1",
+        "M1AP",
+        "SYCP3",
+        "SYCE1",
+        "AURKC"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "sperm-flagellum",
+      "name": "Sperm flagellum structure and motility",
+      "genes": [
+        "DNAH1",
+        "DNAH8",
+        "DNAH17",
+        "CFAP43",
+        "CFAP44",
+        "CFAP69",
+        "SPAG17",
+        "AKAP4",
+        "TTC29"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "catsper-calcium",
+      "name": "CATSPER calcium channel signaling",
+      "genes": [
+        "CATSPER1",
+        "CATSPER2",
+        "CATSPER3",
+        "CATSPER4",
+        "CATSPER5",
+        "CATSPER6"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "fanconi-anemia",
+      "name": "Fanconi anemia DNA repair pathway",
+      "genes": [
+        "FANCA",
+        "FANCB",
+        "FANCM"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "urothelial-rtk",
+      "name": "Urothelial receptor tyrosine kinase signaling",
+      "genes": [
+        "FGFR3",
+        "ERBB2",
+        "ERCC2"
+      ],
+      "resource": "Reactome / literature",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "chromatin-remodeling",
+      "name": "Chromatin remodeling in urologic cancers",
+      "genes": [
+        "PBRM1",
+        "BAP1",
+        "SETD2",
+        "KDM6A"
+      ],
+      "resource": "Reactome / literature",
+      "url": "https://reactome.org/"
+    }
+  ]
 }
