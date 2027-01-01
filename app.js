@@ -1,32 +1,24 @@
-const fallback={
- genes:[["BRCA1","ترمیم همولوگ DNA","سرطان‌های ارثی"],["BRCA2","ترمیم همولوگ DNA","سرطان پروستات"],["ATM","پاسخ به آسیب DNA","چرخه سلولی"],["HOXB13","تنظیم رونویسی","استعداد سرطان پروستات"],["VHL","پاسخ به هیپوکسی","سرطان کلیه"],["AR","محور آندروژن","زیست‌شناسی پروستات"],["CFTR","انتقال یونی","فقدان مادرزادی وازدفران"],["AZF","کروموزوم Y","نارسایی اسپرم‌سازی"],["TEX11","میوز","آزواسپرمی"],["CATSPER1","حرکت اسپرم","اختلال حرکت اسپرم"]],
- conditions:[["سرطان پروستات","BRCA1, BRCA2, ATM, HOXB13"],["سرطان مثانه","FGFR3, TP53, ERCC2"],["سرطان کلیه","VHL, PBRM1, BAP1, FH"],["سرطان بیضه","KIT, KRAS, 12p"],["ناباروری مردان","AZF, CFTR, TEX11, NR5A1"]],
- pathways:[["ترمیم همولوگ DNA","BRCA1, BRCA2, PALB2, RAD51"],["Mismatch repair","MLH1, MSH2, MSH6, PMS2"],["محور آندروژن","AR, SRD5A2, CYP17A1"],["اسپرم‌سازی و میوز","TEX11, SYCP3, DMC1"],["PI3K–AKT–mTOR","PTEN, PIK3CA, AKT1, TSC1"]],
- therapies:[["مهارکننده PARP","Olaparib / Rucaparib","اندیکاسیون‌محور؛ برچسب جاری بررسی شود"],["مهارکننده FGFR","Erdafitinib","فقط در اندیکاسیون‌های مشخص و منتخب"],["ایمونوتراپی","Pembrolizumab و سایر عوامل","وابسته به نوع سرطان و اندیکاسیون"],["ژن‌درمانی ناباروری","رویکردهای پژوهشی","تحقیقاتی؛ درمان استاندارد تأییدشده نیست"]]
-};
-let D={...fallback},tab="genes";
+"use strict";
+const D=window.UROGENOMIC_DATA||{genes:[],conditions:[],pathways:[],therapies:[]};
+let tab="genes";
 const panel=document.querySelector("#panel"),search=document.querySelector("#search");
-const labels={genes:"ژن‌ها",conditions:"بیماری‌ها",pathways:"مسیرها",therapies:"درمان‌ها",fertility:"ناباروری",about:"درباره اطلس"};
-function esc(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function card(title,body,tag=""){return '<article class="item"><h3>'+esc(title)+'</h3>'+body+(tag?'<span class="pill">'+esc(tag)+'</span>':"")+'</article>'}
+const tabs=[...document.querySelectorAll("[data-tab]")];
+const sources={"NCBI Gene":"https://www.ncbi.nlm.nih.gov/gene/","ClinVar":"https://www.ncbi.nlm.nih.gov/clinvar/","ClinGen":"https://clinicalgenome.org/","OMIM":"https://omim.org/","Orphanet":"https://www.orpha.net/","Reactome":"https://reactome.org/","ClinicalTrials.gov":"https://clinicaltrials.gov/","FDA Drugs@FDA":"https://www.accessdata.fda.gov/scripts/cder/daf/","EMA EPAR":"https://www.ema.europa.eu/en/medicines"};
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const arr=x=>Array.isArray(x)?x:[];
+function sourceLinks(list){return arr(list).map(s=>'<a target="_blank" rel="noopener noreferrer" href="'+(sources[s]||"https://www.google.com/search?q="+encodeURIComponent(s))+'">'+esc(s)+'</a>').join(" · ");}
+function card(title,lines,tag,extra=""){return '<article class="item"><h3>'+esc(title)+'</h3>'+lines.filter(Boolean).map(x=>'<p>'+x+'</p>').join("")+(extra?'<details><summary>جزئیات و منابع</summary>'+extra+'</details>':"")+(tag?'<span class="pill">'+esc(tag)+'</span>':"")+'</article>';}
 function render(){
- if(tab==="about"){panel.innerHTML=card("درباره اطلس",'<p>چارچوب پژوهشی ژنوم انسانی با مرجع GRCh38. داده‌های فعلی نمونه و گزیده‌اند و بانک جامع محسوب نمی‌شوند.</p><p>منابع پیشنهادی: Ensembl، NCBI، ClinVar، ClinGen، OMIM، Orphanet، Reactome، KEGG، FDA، EMA و ClinicalTrials.gov.</p><p>هر رکورد باید شناسه منبع، نسخه، تاریخ دریافت، سطح شواهد و وضعیت بازبینی داشته باشد.</p>',"نسخه پژوهشی");return}
- let rows=[];
- if(tab==="genes") rows=(D.genes||[]).map(x=>Array.isArray(x)?x:[x.symbol,x.pathways?.join(" · "),x.clinical_note]);
- if(tab==="conditions") rows=(D.conditions||[]).map(x=>Array.isArray(x)?x:[x.name,(x.genomic_topics||[]).join(", "),x.evidence_note]);
- if(tab==="pathways") rows=(D.pathways||[]).map(x=>Array.isArray(x)?x:[x.name,(x.genes||[]).join(", "),x.resource]);
- if(tab==="therapies") rows=(D.therapies||[]).map(x=>Array.isArray(x)?x:[x.label,(x.examples||[]).join(", "),x.note]);
- if(tab==="fertility") rows=(D.conditions||[]).filter(x=>/reproductive|fertility/i.test((x.domain||"")+" "+x.id)).map(x=>[x.name,(x.genomic_topics||[]).join(", "),x.evidence_note]);
- const q=search.value.trim().toLowerCase();
- rows=rows.filter(r=>r.join(" ").toLowerCase().includes(q));
- panel.innerHTML=rows.length?'<div class="grid">'+rows.map(r=>card(r[0],r.slice(1).map(v=>'<p>'+esc(v)+'</p>').join(""),tab==="therapies"?"سطح مجوز و اندیکاسیون باید جداگانه راستی‌آزمایی شود":"منبع و شواهد نیازمند بازبینی")).join("")+'</div>':'<p class="muted">موردی یافت نشد.</p>';
+ const q=search.value.trim().toLowerCase(); let rows=[];
+ if(tab==="about"){panel.innerHTML=card("درباره UrogenomicAtlas",["نسخه پژوهشی فارسی‌محور با پشتیبانی آفلاین و چارچوب مرجع GRCh38.","این بانک حاشیه‌نویسی کامل ژنوم انسان نیست؛ داده‌های گزیده باید در منابع اصلی بازبینی شوند.","وب و دسکتاپ از کاتالوگ JSON مشترک استفاده می‌کنند و داده‌ها همراه برنامه بسته‌بندی شده‌اند."],"نسخه پژوهشی",'<p>منابع: '+sourceLinks(["NCBI Gene","ClinVar","ClinGen","OMIM","Orphanet","Reactome","ClinicalTrials.gov","FDA Drugs@FDA","EMA EPAR"])+'</p>')+'<p>رکوردها: '+D.genes.length+' ژن، '+D.conditions.length+' گروه بیماری، '+D.pathways.length+' مسیر، '+D.therapies.length+' گروه درمانی.</p>';return;}
+ if(tab==="genes") rows=D.genes.map(g=>({title:g.symbol,lines:[esc(g.name),"<b>مسیرها:</b> "+esc(arr(g.pathways).join("، ")),"<b>حوزه:</b> "+esc(arr(g.domains).join("، ")),"<b>یادداشت:</b> "+esc(g.clinical_note)],tag:g.evidence_level,extra:"<p>"+esc(g.clinical_note)+"</p><p><b>منابع:</b> "+sourceLinks(g.sources)+"</p>"}));
+ if(tab==="conditions") rows=D.conditions.map(d=>({title:d.name,lines:["<b>حوزه:</b> "+esc(d.domain),"<b>فنوتیپ‌ها:</b> "+esc(arr(d.phenotypes).join("، ")),"<b>موضوعات ژنومی:</b> "+esc(arr(d.genomic_topics).join("، ")),"<b>ملاحظه:</b> "+esc(d.evidence_note)],tag:d.id,extra:"<p>منابع: "+sourceLinks(d.sources)+"</p>"}));
+ if(tab==="fertility") rows=D.conditions.filter(d=>/reproductive|fertility/i.test(d.domain+" "+d.id)).map(d=>({title:d.name,lines:["<b>فنوتیپ‌ها:</b> "+esc(arr(d.phenotypes).join("، ")),"<b>ژن‌ها و موضوعات:</b> "+esc(arr(d.genomic_topics).join("، ")),"<b>ملاحظه:</b> "+esc(d.evidence_note)],tag:"سلامت باروری",extra:"<p>"+sourceLinks(d.sources)+"</p>"}));
+ if(tab==="pathways") rows=D.pathways.map(p=>({title:p.name,lines:["<b>ژن‌های مرتبط:</b> "+esc(arr(p.genes).join("، ")),"<b>منبع:</b> "+esc(p.resource)],tag:p.id,extra:p.url?'<p><a target="_blank" rel="noopener noreferrer" href="'+esc(p.url)+'">بازکردن منبع مسیر</a></p>':""}));
+ if(tab==="therapies") rows=D.therapies.map(t=>({title:t.label,lines:["<b>نمونه‌ها:</b> "+esc(arr(t.examples).join("، ")),"<b>وضعیت شواهد:</b> "+esc(t.status),"<b>توضیح:</b> "+esc(t.note)],tag:t.id,extra:"<p>منابع بررسی: "+sourceLinks(t.sources)+"</p>"}));
+ rows=rows.filter(r=>(r.title+" "+r.lines.join(" ")+" "+r.tag+" "+r.extra).toLowerCase().includes(q));
+ panel.innerHTML=rows.length?'<div class="grid">'+rows.map(r=>card(r.title,r.lines,r.tag,r.extra)).join("")+'</div>':'<p class="muted">موردی یافت نشد.</p>';
 }
-document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.tab;document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));render()}));
+tabs.forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.tab;tabs.forEach(x=>x.classList.toggle("active",x===b));render();}));
 search.addEventListener("input",render);
-async function loadCatalog(){
- try{
-  const [g,d,p,t]=await Promise.all(["genes","diseases","pathways","therapies"].map(n=>fetch("data/"+n+".json").then(r=>{if(!r.ok)throw Error(n);return r.json()})));
-  D.genes=g.genes;D.conditions=d.diseases;D.pathways=p.pathways;D.therapies=t.categories;render();
- }catch(e){console.info("Using bundled fallback catalogue (local file mode or data unavailable).",e)}
-}
-render();loadCatalog();
+render();
