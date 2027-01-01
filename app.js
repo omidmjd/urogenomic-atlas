@@ -2,7 +2,7 @@
 const D=window.UROGENOMIC_DATA||{genes:[],conditions:[],pathways:[],therapies:[]};
 const $=s=>document.querySelector(s), treeEl=$("#tree"), content=$("#content"), searchEl=$("#treeSearch");
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const arr=v=>Array.isArray(v)?v:[];
+const arr=v=>Array.isArray(v)?v:(v==null||v===""?[]:[v]);
 const domainLabels={
  prostate_cancer:"سرطان پروستات",prostate_cancer_research:"ژنومیک سرطان پروستات",renal_cell_carcinoma:"سرطان کلیه",renal_cancer:"تومورهای کلیه",
  urothelial_cancer:"سرطان اوروتلیال و مثانه",bladder_cancer:"سرطان مثانه",testicular_germ_cell_tumor_research:"تومورهای بیضه",
