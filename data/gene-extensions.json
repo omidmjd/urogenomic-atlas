@@ -4,7 +4,8 @@
     "https://www.ncbi.nlm.nih.gov/books/NBK1122/",
     "https://www.ncbi.nlm.nih.gov/books/NBK1339/",
     "https://search.clinicalgenome.org/",
-    "https://pubmed.ncbi.nlm.nih.gov/?term=primary+ciliary+dyskinesia+male+infertility"
+    "https://pubmed.ncbi.nlm.nih.gov/?term=primary+ciliary+dyskinesia+male+infertility",
+    "https://doi.org/10.3389/fendo.2025.1643543"
   ],
   "records": [
     {
@@ -3030,5 +3031,15 @@
       ]
     }
   ],
-  "evidence_note": "Review-level grades reflect a published systematic assessment of gene–disease relationships searched through 2024-09-24. These are not ACMG/AMP classifications of individual variants; update with later evidence and expert curation."
+  "evidence_note": "Review-level grades reflect a published systematic assessment of gene–disease relationships searched through 2024-09-24. These are not ACMG/AMP classifications of individual variants; update with later evidence and expert curation.",
+  "review_metadata": {
+    "title": "A systematic review and evidence assessment of monogenic gene-disease relationships in human male infertility",
+    "publication_date": "2025-08-28",
+    "literature_cutoff": "2024-09-24",
+    "reviewed_gdrs": 191,
+    "moderate_or_higher_gdrs": 100,
+    "limited_gdrs": 82,
+    "no_evidence_gdrs": 9,
+    "warning": "The review-level evidence grade is not an ACMG/AMP classification of an individual variant. Literature after the search cutoff is not represented."
+  }
 }
