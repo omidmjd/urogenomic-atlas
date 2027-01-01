@@ -33,7 +33,30 @@ function renderGroup(n){const kids=n.children||[];content.innerHTML='<div class=
 function info(title,body){return '<div class="info-block"><h3>'+title+'</h3><p>'+body+'</p></div>'}
 function chips(items){return '<div class="chip-list">'+arr(items).map(x=>'<span class="chip">'+esc(x)+'</span>').join("")+'</div>'}
 function renderRecord(n){const d=n.data||{},isGene=!!d.symbol,isPathway=Array.isArray(d.genes)&&!!d.resource,isTherapy=!!d.status||!!d.examples,isCondition=n.id.startsWith("condition:");let title=isCondition?displayRecord(n):(d.symbol||d.name||d.label||n.label),subtitle=isGene?d.name:(isCondition?domainLabel(d.domain):d.resource||t("research"));let fields="";
-if(n.id.startsWith("study:")){fields=info(t("topic"),esc(d.topic||""))+info(t("status"),esc(d.status||""))+info(t("description"),esc(d.note||""))+info(t("source"),'<div class="source-links"><a href="'+esc(d.url||"#")+'" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a><a href="'+esc(d.pubmed||"#")+'" target="_blank" rel="noopener">PubMed ↗</a></div>');}else if(isGene){info(t("domains"),chips(geneDomain(d)))+info(t("pathwaysLabel"),'<div class="chip-list">'+arr(d.pathways).map(p=>{const key=String(p).toLowerCase().replaceAll("_","-");const x=D.pathways.find(z=>z.id===key||z.name.toLowerCase()===String(p).toLowerCase());return x?'<button class="chip" data-node="pathway:'+esc(x.id)+'">'+esc(x.name)+' ↗</button>':'<span class="chip">'+esc(p)+'</span>';}).join("")+'</div>')+info(t("evidence"),esc(d.evidence_level||"—"))+info(t("note"),'<span class="source-note">'+esc(d.clinical_note||t("noNote"))+'</span>');}
+if(n.id.startsWith("study:")){fields=info(t("topic"),esc(d.topic||""))+info(t("status"),esc(d.status||""))+info(t("description"),esc(d.note||""))+info(t("source"),'<div class="source-links"><a href="'+esc(d.url||"#")+'" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a><a href="'+esc(d.pubmed||"#")+'" target="_blank" rel="noopener">PubMed ↗</a></div>');}else if(isGene){
+const geneKey=encodeURIComponent(d.symbol||"");
+const geneLinks=[
+["NCBI Gene","https://www.ncbi.nlm.nih.gov/gene/?term="+geneKey],
+["Ensembl","https://www.ensembl.org/Homo_sapiens/Search/Results?q="+geneKey],
+["ClinVar","https://www.ncbi.nlm.nih.gov/clinvar/?term="+geneKey+"%5Bgene%5D"],
+["ClinGen","https://search.clinicalgenome.org/kb/gene-dosage"],
+["PubMed","https://pubmed.ncbi.nlm.nih.gov/?term="+geneKey+"%5BTitle%2FAbstract%5D"],
+["Reactome","https://reactome.org/content/query?q="+geneKey]
+];
+const pathwayHtml='<div class="chip-list">'+arr(d.pathways).map(p=>{const key=String(p).toLowerCase().replaceAll("_","-");const x=D.pathways.find(z=>z.id===key||z.name.toLowerCase()===String(p).toLowerCase());return x?'<button class="chip" data-node="pathway:'+esc(x.id)+'">'+esc(x.name)+' ↗</button>':'<span class="chip">'+esc(p)+'</span>';}).join("")+'</div>';
+const geneMeta='<div class="chip-list">'+[['HGNC',d.hgnc_id],['NCBI Gene',d.ncbi_gene_id],['Ensembl',d.ensembl_id],['UniProt',d.uniprot_id]].filter(x=>x[1]).map(x=>'<span class="chip">'+esc(x[0])+': '+esc(x[1])+'</span>').join("")+'</div>';
+const coords=d.coordinates?esc(d.coordinates): (EN?'Not curated in this local record; open NCBI/Ensembl for the current GRCh38 locus.':'در این رکورد محلی ثبت نشده؛ برای مختصات به‌روز GRCh38 پایگاه NCBI یا Ensembl را باز کنید.');
+const therapyNote=EN?'No gene-specific drug or gene-therapy association is curated for this record yet. Drug–target links must be supported by an indication-specific source; direct gene/RNA therapies are tracked separately from drugs targeting gene products.':'هنوز ارتباط دارو یا ژن‌درمانی اختصاصی برای این رکورد در کاتالوگ محلی ثبت نشده است. پیوند دارو–هدف باید منبع و اندیکاسیون مشخص داشته باشد؛ ژن‌درمانی و RNA درمانی مستقیم نیز جدا از داروهای هدف‌گیرنده محصولات ژن ثبت می‌شوند.';
+fields=info(EN?'Gene identity & identifiers':'هویت ژن و شناسه‌ها',geneMeta||'<span class="muted">—</span>')
++info(EN?'GRCh38 genomic location':'موقعیت ژنومی GRCh38',coords)
++info(t("domains"),chips(geneDomain(d)))
++info(EN?'Known pathways':'مسیرهای شناخته‌شده',pathwayHtml)
++info(EN?'Variant evidence':'شواهد واریانت',EN?'No variant-level records are embedded yet. Search ClinVar and ClinGen using the gene-specific links below; interpret each variant independently.':'هنوز رکورد واریانت به‌صورت محلی تعبیه نشده است. از پیوندهای اختصاصی ClinVar و ClinGen استفاده کنید؛ هر واریانت باید مستقل تفسیر شود.')
++info(EN?'Drugs & direct gene/RNA therapies':'داروها و ژن/RNA درمانی',therapyNote)
++info(t("evidence"),esc(d.evidence_level||"—"))
++info(t("note"),'<span class="source-note">'+esc(d.clinical_note||t("noNote"))+'</span>')
++info(EN?'Authoritative gene resources':'پایگاه‌های مرجع اختصاصی این ژن','<div class="source-links">'+geneLinks.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>');
+}
 else if(isPathway){fields=info(t("relatedGenes"),'<div class="chip-list">'+arr(d.genes).map(g=>'<button class="chip" data-node="gene:'+esc(g)+'">'+esc(g)+' ↗</button>').join("")+'</div>')+info(t("source"),esc(d.resource||"—"))+info(t("identifier"),esc(d.id||"—"));if(d.url)fields+=info(t("source"),'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+t("openRef")+' ↗</a>');}
 else if(isTherapy){fields=info(t("examples"),chips(d.examples))+info(t("status"),esc(d.status||"—"))+info(t("description"),esc(d.note||""));}
 else{fields=info(t("domain"),esc(domainLabel(d.domain)))+info(t("phenotypes"),chips(d.phenotypes))+info(t("genomicTopics"),chips(d.genomic_topics))+info(t("evidenceNote"),'<span class="source-note">'+esc(d.evidence_note||"")+'</span>');const ids=arr(d.genomic_topics);const matches=D.genes.filter(g=>ids.includes(g.symbol));if(matches.length)fields+=info(t("suggestedGenes"),'<div class="chip-list">'+matches.map(g=>'<button class="chip" data-node="gene:'+esc(g.symbol)+'">'+esc(g.symbol)+' ↗</button>').join("")+'</div>');}
