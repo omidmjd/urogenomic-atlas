@@ -53,14 +53,14 @@ const geneLinks=[
 ["Reactome","https://reactome.org/content/query?q="+geneKey]
 ];
 const pathwayHtml='<div class="chip-list">'+arr(d.pathways).map(p=>{const key=String(p).toLowerCase().replaceAll("_","-");const x=D.pathways.find(z=>z.id===key||z.name.toLowerCase()===String(p).toLowerCase());return x?'<button class="chip" data-node="pathway:'+esc(x.id)+'">'+esc(x.name)+' ↗</button>':'<span class="chip">'+esc(p)+'</span>';}).join("")+'</div>';
-const geneMeta='<div class="chip-list">'+[['HGNC',d.hgnc_id],['NCBI Gene',d.ncbi_gene_id],['Ensembl',d.ensembl_id],['UniProt',d.uniprot_id]].filter(x=>x[1]).map(x=>'<span class="chip">'+esc(x[0])+': '+esc(x[1])+'</span>').join("")+'</div>';
+const geneMeta='<div class="chip-list">'+[['HGNC',d.hgnc_id],['NCBI Gene',d.ncbi_gene_id],['Ensembl',d.ensembl_id],['UniProt',d.uniprot_id],['Cytoband',d.gene_disease_evidence?.cytoband],['Inheritance',d.gene_disease_evidence?.inheritance],['OMIM',d.gene_disease_evidence?.omim]].filter(x=>x[1]).map(x=>'<span class="chip">'+esc(x[0])+': '+esc(x[1])+'</span>').join("")+'</div>';
 const coords=d.coordinates?esc(d.coordinates): (EN?'Not curated in this local record; open NCBI/Ensembl for the current GRCh38 locus.':'در این رکورد محلی ثبت نشده؛ برای مختصات به‌روز GRCh38 پایگاه NCBI یا Ensembl را باز کنید.');
 const linkedDrugs=arr(D.drugRecords).filter(x=>arr(x.targets).includes(d.symbol)||arr(x.biomarkers).includes(d.symbol));
 const drugHtml=linkedDrugs.map(x=>{const group=D.therapies.find(g=>arr(g.examples).includes(x.drug));return '<button class="chip drug-chip" data-drug="'+esc(x.drug)+'" data-therapy="'+esc(group?.id||"")+'">'+esc(x.drug)+' ↗</button>';}).join("");
 const therapyNote=linkedDrugs.length?'<div class="chip-list">'+drugHtml+'</div>':(EN?'No curated drug-target link is available for this gene in the local catalogue yet.':'هنوز پیوند دارو–هدف برای این ژن در کاتالوگ محلی ثبت نشده است.');
 const directTherapyNote=EN?'Direct gene/RNA replacement or editing is tracked separately and is not implied by protein-targeting drugs.':'جایگزینی یا ویرایش مستقیم ژن/RNA جداگانه ثبت می‌شود و از وجود داروهای هدف‌گیرنده پروتئین قابل استنباط نیست.';
 +info(EN?'Linked drugs / molecular targets':'داروهای مرتبط و اهداف مولکولی',therapyNote)+info(EN?'Direct gene / RNA therapy':'ژن‌درمانی و RNA درمانی مستقیم',directTherapyNote)
-+info(EN?"Gene–disease evidence grade":"درجه شواهد ارتباط ژن و بیماری",d.gene_disease_evidence?esc((d.gene_disease_evidence.grade||"—")+" · "+(d.gene_disease_evidence.phenotype||"")+". "+(d.gene_disease_evidence.scope||"")):esc(d.evidence_level||"—"))
++info(EN?"Gene–disease evidence grade":"درجه شواهد ارتباط ژن و بیماری",d.gene_disease_evidence?esc((d.gene_disease_evidence.grade||"—")+" · "+(d.gene_disease_evidence.phenotype||"")+". "+(d.gene_disease_evidence.inheritance||"")+"; "+(d.gene_disease_evidence.scope||"")):esc(d.evidence_level||"—"))
 +info(t("note"),'<span class="source-note">'+esc(d.clinical_note||t("noNote"))+'</span>')
 +info(EN?'Authoritative gene resources':'پایگاه‌های مرجع اختصاصی این ژن','<div class="source-links">'+geneLinks.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>').join("")+'</div>');
 }
