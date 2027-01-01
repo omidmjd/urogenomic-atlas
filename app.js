@@ -21,6 +21,8 @@ const byDomain=(items,field)=>{const groups=new Map();items.forEach(item=>arr(it
 const conditions=arr(D.conditions);
 const conditionGroups=byDomain(conditions,"domain"),geneGroups=byDomain(D.genes,"domains");
 const fertilityGroups=conditionGroups.filter(g=>/reproductive|fertility/i.test(g.id)||g.children.some(c=>/infertility|vas-deferens|hypogonadotropic/i.test(c.id)));
+// Expand gene-domain branches on first load so gene records are immediately visible.
+geneGroups.forEach(group=>state.expanded.add(group.id));
 const roots=[node("overview",t("overview"),"⌂",[],"overview"),node("genes",t("genes"),"⌘",geneGroups),node("diseases",t("diseases"),"▤",conditionGroups),node("fertility",t("fertility"),"♧",fertilityGroups),node("pathways",t("pathways"),"⌬",D.pathways.map(x=>node("pathway:"+x.id,x.name,"·",[],"record",x))),node("therapies",t("therapies"),"✚",D.therapies.map(x=>node("therapy:"+x.id,x.label,"·",[],"record",x))),node("studies",t("studies"),"⌕",arr(D.studies).map(x=>node("study:"+x.id,x.label,"·",[],"record",x))),node("resources",t("resources"),"↗",[],"resources")];
 function findNode(id,nodes=roots){for(const n of nodes){if(n.id===id)return n;const f=findNode(id,n.children);if(f)return f;}return null;}
 function displayRecord(n){const d=n.data||{};if(n.id.startsWith("condition:"))return t(diseaseNames[d.id]||d.name||n.label);return n.label;}
