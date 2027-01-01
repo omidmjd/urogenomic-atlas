@@ -2356,6 +2356,466 @@ window.UROGENOMIC_DATA = {
         "PubMed",
         "Systematic review of monogenic male infertility"
       ]
+    },
+    {
+      "symbol": "ACTL9",
+      "name": "actin like 9",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Fertilization failure",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "19p13.2",
+        "omim": "619258",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Biallelic variants reported in human fertilization failure; phenotype and variant interpretation require specialist review. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ATG4D",
+      "name": "autophagy related 4D cysteine peptidase",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "19p13.2",
+        "omim": "611340",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Reported biallelic association with non-obstructive azoospermia in the 2025 evidence assessment. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC34",
+      "name": "coiled-coil domain containing 34",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Oligoasthenoteratozoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "11p14.1",
+        "omim": "620084",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Newly reported gene–disease relationship rated moderate in the 2025 systematic evidence assessment. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CFAP61",
+      "name": "cilia and flagella associated protein 61",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Multiple morphological abnormalities of the sperm flagella",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "20p11.23",
+        "omim": "620409",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Biallelic variants reported in MMAF; included among newly recognized moderate-evidence associations. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNHD1",
+      "name": "dynein heavy chain domain 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Multiple morphological abnormalities of the sperm flagella",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "11p15.4",
+        "omim": "619712",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Reported biallelic association with MMAF; moderate evidence in the 2025 systematic review. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DRC3",
+      "name": "dynein regulatory complex subunit 3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenozoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "17p11.2",
+        "omim": "Not assigned in review",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Moderate evidence reported for asthenozoospermia; nomenclature and gene–disease curation should be checked against current resources. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "GCNA",
+      "name": "germ cell nuclear antigen",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "X-linked",
+        "cytoband": "Xq13.1",
+        "omim": "301077",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "X-linked gene–disease relationship reported with moderate evidence for non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "IFT140",
+      "name": "intraflagellar transport 140",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "definitive",
+        "phenotype": "Oligoasthenoteratozoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "16p13.3",
+        "omim": "617781",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "definitive_gene_disease_evidence",
+      "clinical_note": "Definitive association in the 2025 systematic review; biallelic variants reported with reproductive phenotypes. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "IGSF1",
+      "name": "immunoglobulin superfamily member 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia / reproductive endocrine phenotype",
+        "inheritance": "X-linked",
+        "cytoband": "Xq26.1",
+        "omim": "300888",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Moderate evidence reported; evaluate endocrine phenotype and inheritance alongside infertility presentation. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "LRRC23",
+      "name": "leucine rich repeat containing 23",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Asthenozoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "12p13.31",
+        "omim": "620848",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Moderate evidence for asthenozoospermia in the 2025 systematic review. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "MSH5",
+      "name": "mutS homolog 5",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "6p21.33",
+        "omim": "619937",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Strong evidence reported for biallelic MSH5-associated non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PNLDC1",
+      "name": "poli nucleotide phosphorylase like domain containing 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "6q25.3",
+        "omim": "619528",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Moderate evidence for a biallelic association with non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SHOC1",
+      "name": "SHOC1 meiosis protein",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "9q31.3",
+        "omim": "619949",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Meiotic gene with moderate evidence for biallelic non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SPATA22",
+      "name": "spermatogenesis associated 22",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "17p13.2",
+        "omim": "621001",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Meiosis-related gene with moderate evidence for biallelic non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TERB1",
+      "name": "telomere repeat binding bouquet formation protein 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "16q22.1",
+        "omim": "619646",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "Meiosis-related gene with moderate evidence for biallelic non-obstructive azoospermia. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TKTL1",
+      "name": "transketolase like 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "moderate",
+        "phenotype": "Non-obstructive azoospermia",
+        "inheritance": "X-linked",
+        "cytoband": "Xq28",
+        "omim": "300044",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "moderate_gene_disease_evidence",
+      "clinical_note": "X-linked association reported with moderate evidence; evaluate current independent replication and variant evidence. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TTC12",
+      "name": "tetratricopeptide repeat domain 12",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "spermatogenesis",
+        "sperm_flagellum"
+      ],
+      "gene_disease_evidence": {
+        "grade": "strong",
+        "phenotype": "Primary ciliary dyskinesia",
+        "inheritance": "Autosomal recessive",
+        "cytoband": "11q23.2",
+        "omim": "618801",
+        "source_review": "2025 systematic review; literature searched through 2024-09-24",
+        "scope": "Published gene–disease relationship evidence; not ACMG classification of an individual variant."
+      },
+      "evidence_level": "strong_gene_disease_evidence",
+      "clinical_note": "Strong evidence for PCD association; sperm flagellar phenotype should be documented rather than assumed in every affected individual. This grade is review-level clinical validity, not a variant classification. Confirm current ClinGen/OMIM/NCBI curation and assess segregation, phenotype and variant classification.",
+      "sources": [
+        "2025 systematic review of monogenic male infertility",
+        "NCBI Gene",
+        "PubMed"
+      ]
     }
   ],
   "conditions": [
@@ -4013,5 +4473,5 @@ window.UROGENOMIC_DATA = {
     }
   ],
   "gene_extension_note": "Additional motile-cilia/flagellar and spermatogenesis genes added as curated associations. PCD gene validity does not imply every affected male is infertile; fertility phenotype and variant evidence must be assessed separately.",
-  "gene_evidence_note": "Gene evidence grades summarize published gene–phenotype literature and are not equivalent to ACMG variant classification or ClinGen definitive validity. Candidate genes must not be treated as established diagnostic findings."
+  "gene_evidence_note": "Evidence grades are review-level gene–disease validity summaries, not ACMG/AMP classifications of individual variants. Review searched literature through 2024-09-24 and may not reflect later evidence."
 };
