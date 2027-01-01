@@ -1,0 +1,21 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://urogenomic-atlas.example/schemas/record.schema.json",
+ "title":"UrogenomicAtlas evidence record",
+ "type":"object",
+ "required":["id","record_type","label","evidence_level","sources","review_status"],
+ "properties":{
+  "id":{"type":"string","minLength":1},
+  "record_type":{"enum":["gene","variant","disease","pathway","drug","trial","phenotype"]},
+  "label":{"type":"string"},
+  "genome_assembly":{"type":["string","null"],"enum":["GRCh38","GRCh37",null]},
+  "accession":{"type":["string","null"]},
+  "evidence_level":{"enum":["regulatory_approved_indication","guideline_supported","clinical_validity_strong","clinical_validity_moderate","limited_or_conflicting","research_association","preclinical","unknown"]},
+  "sources":{"type":"array","items":{"type":"string"},"minItems":1},
+  "source_release":{"type":["string","null"]},
+  "review_date":{"type":["string","null"],"format":"date"},
+  "review_status":{"enum":["unreviewed","curated","expert_reviewed","deprecated"]},
+  "clinical_note":{"type":["string","null"]}
+ },
+ "additionalProperties":true
+}
