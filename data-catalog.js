@@ -11,88 +11,7 @@ window.UROGENOMIC_DATA = {
       "pathways": [
         "homologous_recombination",
         "DNA_damage_response"
-      ,
-{
-    "id": "meiosis",
-    "name": "Meiosis and meiotic recombination",
-    "genes": [
-      "TEX11",
-      "TEX15",
-      "MEI1",
-      "M1AP",
-      "SYCP3",
-      "SYCE1",
-      "AURKC"
-    ],
-    "resource": "Reactome",
-    "url": "https://reactome.org/"
-  },
-{
-    "id": "sperm-flagellum",
-    "name": "Sperm flagellum structure and motility",
-    "genes": [
-      "DNAH1",
-      "DNAH8",
-      "DNAH17",
-      "CFAP43",
-      "CFAP44",
-      "CFAP69",
-      "SPAG17",
-      "AKAP4",
-      "TTC29"
-    ],
-    "resource": "NCBI Gene / literature",
-    "url": "https://www.ncbi.nlm.nih.gov/gene/"
-  },
-{
-    "id": "catsper-calcium",
-    "name": "CATSPER calcium channel signaling",
-    "genes": [
-      "CATSPER1",
-      "CATSPER2",
-      "CATSPER3",
-      "CATSPER4",
-      "CATSPER5",
-      "CATSPER6"
-    ],
-    "resource": "NCBI Gene / literature",
-    "url": "https://www.ncbi.nlm.nih.gov/gene/"
-  },
-{
-    "id": "fanconi-anemia",
-    "name": "Fanconi anemia DNA repair pathway",
-    "genes": [
-      "FANCA",
-      "FANCB",
-      "FANCM"
-    ],
-    "resource": "Reactome",
-    "url": "https://reactome.org/"
-  },
-{
-    "id": "urothelial-rtk",
-    "name": "Urothelial receptor tyrosine kinase signaling",
-    "genes": [
-      "FGFR3",
-      "ERBB2",
-      "ERCC2"
-    ],
-    "resource": "Reactome / literature",
-    "url": "https://reactome.org/"
-  },
-{
-    "id": "chromatin-remodeling",
-    "name": "Chromatin remodeling in urologic cancers",
-    "genes": [
-      "PBRM1",
-      "BAP1",
-      "SETD2",
-      "KDM6A"
-    ],
-    "resource": "Reactome / literature",
-    "url": "https://reactome.org/"
-  }
-],
+      ],
       "evidence_level": "established_gene_function",
       "clinical_note": "Germline and somatic findings require context-specific interpretation; do not infer treatment eligibility from gene name alone.",
       "sources": [
@@ -704,797 +623,796 @@ window.UROGENOMIC_DATA = {
         "NCBI Gene",
         "OMIM"
       ]
+    },
+    {
+      "symbol": "ADGRG2",
+      "name": "adhesion G protein-coupled receptor G2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "epididymal_function"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected X-linked congenital absence of the vas deferens phenotypes.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PLCZ1",
+      "name": "phospholipase C zeta 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "oocyte_activation",
+        "fertilization"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Rare variants reported in fertilization failure; evidence is variant-specific.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "AURKC",
+      "name": "aurora kinase C",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Biallelic pathogenic variants are associated with macrozoospermia in defined cases.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "WEE2",
+      "name": "WEE1 homolog 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "oocyte_activation",
+        "cell_cycle"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Reported in human fertilization-failure literature; not a routine male-infertility marker.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TEX15",
+      "name": "testis expressed 15",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected non-obstructive azoospermia cases; variant interpretation requires segregation.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "MEI1",
+      "name": "meiosis inhibitor 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Rare biallelic variants linked to meiotic arrest; clinical evidence remains limited.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "M1AP",
+      "name": "meiosis 1 associated protein",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Reported in selected spermatogenic-failure cohorts; evidence is variant-dependent.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SYCP3",
+      "name": "synaptonemal complex protein 3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Selected variants reported with spermatogenic failure; assess segregation and phenotype.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SYCE1",
+      "name": "synaptonemal complex central element protein 1",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "meiosis",
+        "spermatogenesis"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Biallelic variants associated with selected meiotic-arrest phenotypes.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FANCM",
+      "name": "FA complementation group M",
+      "domains": [
+        "male_infertility",
+        "dna_repair"
+      ],
+      "pathways": [
+        "fanconi_anemia_pathway",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Reproductive associations reported in selected studies; distinguish from Fanconi anemia diagnosis.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FANCA",
+      "name": "FA complementation group A",
+      "domains": [
+        "male_infertility",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "fanconi_anemia_pathway",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Biallelic pathogenic variants cause Fanconi anemia; reproductive findings need syndromic assessment.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FANCB",
+      "name": "FA complementation group B",
+      "domains": [
+        "male_infertility",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "fanconi_anemia_pathway",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "X-linked Fanconi anemia gene; isolated infertility is not diagnostic.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CATSPER2",
+      "name": "cation channel sperm associated 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Deletions involving CATSPER2 can cause deafness-infertility syndrome.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CATSPER3",
+      "name": "cation channel sperm associated 3",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Reported in selected sperm motility phenotypes; validity differs across CATSPER genes.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CATSPER4",
+      "name": "cation channel sperm associated 4",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Sperm-channel biology is established; human monogenic evidence needs review.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CATSPER5",
+      "name": "cation channel sperm associated 5",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Included as a sperm-function research gene, not an established diagnostic marker.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CATSPER6",
+      "name": "cation channel sperm associated 6",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "calcium_signaling"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Included as a sperm-function research gene; clinical validity remains evolving.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CFAP44",
+      "name": "cilia and flagella associated protein 44",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Biallelic variants reported in multiple morphological abnormalities of sperm flagella.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CFAP69",
+      "name": "cilia and flagella associated protein 69",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Reported in selected sperm flagellar defects; correlate with phenotype.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAH17",
+      "name": "dynein axonemal heavy chain 17",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected multiple morphological abnormalities of sperm flagella.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAH8",
+      "name": "dynein axonemal heavy chain 8",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Reported in sperm flagellar structural defects; phenotype match is essential.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "AKAP4",
+      "name": "A-kinase anchoring protein 4",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "sperm_motility"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Important sperm fibrous-sheath protein; human monogenic evidence needs case review.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SLC26A8",
+      "name": "solute carrier family 26 member 8",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_motility",
+        "epithelial_ion_transport"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Rare variants reported with sperm motility and morphology abnormalities.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SPAG17",
+      "name": "sperm associated antigen 17",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with selected flagellar dysfunction; assess respiratory ciliary symptoms.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "QRICH2",
+      "name": "glutamine rich 2",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "spermiogenesis",
+        "sperm_motility"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Biallelic variants reported in selected sperm morphology and motility disorders.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TTC29",
+      "name": "tetratricopeptide repeat domain 29",
+      "domains": [
+        "male_infertility"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "ciliary_motility"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Candidate flagellar gene; human infertility evidence is evolving.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FGFR3",
+      "name": "fibroblast growth factor receptor 3",
+      "domains": [
+        "urothelial_cancer"
+      ],
+      "pathways": [
+        "RTK_signaling",
+        "MAPK_signaling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Activating alterations occur in subsets of urothelial tumors; predictive use is setting-specific.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ERCC2",
+      "name": "ERCC excision repair 2",
+      "domains": [
+        "urothelial_cancer",
+        "dna_repair"
+      ],
+      "pathways": [
+        "nucleotide_excision_repair",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Somatic alterations are linked to bladder-cancer biology and platinum-response research.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ERBB2",
+      "name": "erb-b2 receptor tyrosine kinase 2",
+      "domains": [
+        "urothelial_cancer"
+      ],
+      "pathways": [
+        "RTK_signaling",
+        "PI3K_AKT_signaling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "HER2 expression/amplification may matter in selected settings; assay criteria apply.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PBRM1",
+      "name": "polybromo 1",
+      "domains": [
+        "renal_cell_carcinoma"
+      ],
+      "pathways": [
+        "chromatin_remodeling",
+        "SWI_SNF"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Frequently altered in clear-cell renal carcinoma; predictive implications are context-dependent.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "BAP1",
+      "name": "BRCA1 associated protein 1",
+      "domains": [
+        "renal_cell_carcinoma",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "chromatin_remodeling",
+        "ubiquitin_signaling"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Somatic and germline findings have distinct implications; assess hereditary context.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SETD2",
+      "name": "SET domain containing 2",
+      "domains": [
+        "renal_cell_carcinoma"
+      ],
+      "pathways": [
+        "histone_methylation",
+        "chromatin_remodeling"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Commonly altered in clear-cell renal carcinoma; gene status alone does not select therapy.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "KDM6A",
+      "name": "lysine demethylase 6A",
+      "domains": [
+        "urothelial_cancer"
+      ],
+      "pathways": [
+        "chromatin_remodeling",
+        "histone_modification"
+      ],
+      "evidence_level": "established_gene_function",
+      "clinical_note": "Recurrently altered in bladder cancer; currently mainly biological/research annotation.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CDK12",
+      "name": "cyclin dependent kinase 12",
+      "domains": [
+        "prostate_cancer",
+        "dna_repair"
+      ],
+      "pathways": [
+        "transcriptional_regulation",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Biallelic loss defines a molecular subset under study; not equivalent to BRCA1/2.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SPOP",
+      "name": "speckle type BTB/POZ protein",
+      "domains": [
+        "prostate_cancer"
+      ],
+      "pathways": [
+        "androgen_signaling",
+        "ubiquitin_signaling"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Recurrent mutations define a prostate cancer molecular subtype, not a standalone drug marker.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "FOXA1",
+      "name": "forkhead box A1",
+      "domains": [
+        "prostate_cancer"
+      ],
+      "pathways": [
+        "androgen_signaling",
+        "transcriptional_regulation"
+      ],
+      "evidence_level": "research_association",
+      "clinical_note": "Influences prostate lineage and androgen receptor programs; actionability is context-specific.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "PALB2",
+      "name": "partner and localizer of BRCA2",
+      "domains": [
+        "prostate_cancer",
+        "dna_repair"
+      ],
+      "pathways": [
+        "homologous_recombination",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Hereditary cancer relevance; therapy selection requires alteration-specific evidence.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RAD51D",
+      "name": "RAD51 paralog D",
+      "domains": [
+        "prostate_cancer",
+        "dna_repair"
+      ],
+      "pathways": [
+        "homologous_recombination",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "DNA-repair gene; urologic treatment implications require current indication-specific evidence.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "BRIP1",
+      "name": "BRCA1 interacting protein C-terminal helicase 1",
+      "domains": [
+        "dna_repair",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "homologous_recombination",
+        "DNA_damage_response"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Hereditary cancer associations are context-specific; do not infer prostate treatment sensitivity.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SDHB",
+      "name": "succinate dehydrogenase complex iron sulfur subunit B",
+      "domains": [
+        "renal_cancer",
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mitochondrial_metabolism",
+        "TCA_cycle"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Pathogenic variants predispose to SDH-related tumors, including rare renal cancer.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SDHC",
+      "name": "succinate dehydrogenase complex subunit C",
+      "domains": [
+        "hereditary_cancer"
+      ],
+      "pathways": [
+        "mitochondrial_metabolism",
+        "TCA_cycle"
+      ],
+      "evidence_level": "gene_disease_association",
+      "clinical_note": "Associated with SDH-deficient tumor predisposition; renal manifestations are uncommon.",
+      "sources": [
+        "NCBI Gene",
+        "HGNC",
+        "ClinVar",
+        "PubMed"
+      ]
     }
-  ,
-{
-    "symbol": "ADGRG2",
-    "name": "adhesion G protein-coupled receptor G2",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "epididymal_function"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Associated with selected X-linked congenital absence of the vas deferens phenotypes.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "PLCZ1",
-    "name": "phospholipase C zeta 1",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "oocyte_activation",
-      "fertilization"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Rare variants reported in fertilization failure; evidence is variant-specific.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "AURKC",
-    "name": "aurora kinase C",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Biallelic pathogenic variants are associated with macrozoospermia in defined cases.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "WEE2",
-    "name": "WEE1 homolog 2",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "oocyte_activation",
-      "cell_cycle"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Reported in human fertilization-failure literature; not a routine male-infertility marker.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "TEX15",
-    "name": "testis expressed 15",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Associated with selected non-obstructive azoospermia cases; variant interpretation requires segregation.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "MEI1",
-    "name": "meiosis inhibitor 1",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Rare biallelic variants linked to meiotic arrest; clinical evidence remains limited.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "M1AP",
-    "name": "meiosis 1 associated protein",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Reported in selected spermatogenic-failure cohorts; evidence is variant-dependent.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SYCP3",
-    "name": "synaptonemal complex protein 3",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Selected variants reported with spermatogenic failure; assess segregation and phenotype.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SYCE1",
-    "name": "synaptonemal complex central element protein 1",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "meiosis",
-      "spermatogenesis"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Biallelic variants associated with selected meiotic-arrest phenotypes.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "FANCM",
-    "name": "FA complementation group M",
-    "domains": [
-      "male_infertility",
-      "dna_repair"
-    ],
-    "pathways": [
-      "fanconi_anemia_pathway",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Reproductive associations reported in selected studies; distinguish from Fanconi anemia diagnosis.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "FANCA",
-    "name": "FA complementation group A",
-    "domains": [
-      "male_infertility",
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "fanconi_anemia_pathway",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "Biallelic pathogenic variants cause Fanconi anemia; reproductive findings need syndromic assessment.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "FANCB",
-    "name": "FA complementation group B",
-    "domains": [
-      "male_infertility",
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "fanconi_anemia_pathway",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "X-linked Fanconi anemia gene; isolated infertility is not diagnostic.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CATSPER2",
-    "name": "cation channel sperm associated 2",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "calcium_signaling"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Deletions involving CATSPER2 can cause deafness-infertility syndrome.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CATSPER3",
-    "name": "cation channel sperm associated 3",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "calcium_signaling"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Reported in selected sperm motility phenotypes; validity differs across CATSPER genes.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CATSPER4",
-    "name": "cation channel sperm associated 4",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "calcium_signaling"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Sperm-channel biology is established; human monogenic evidence needs review.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CATSPER5",
-    "name": "cation channel sperm associated 5",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "calcium_signaling"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Included as a sperm-function research gene, not an established diagnostic marker.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CATSPER6",
-    "name": "cation channel sperm associated 6",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "calcium_signaling"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Included as a sperm-function research gene; clinical validity remains evolving.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CFAP44",
-    "name": "cilia and flagella associated protein 44",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Biallelic variants reported in multiple morphological abnormalities of sperm flagella.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CFAP69",
-    "name": "cilia and flagella associated protein 69",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Reported in selected sperm flagellar defects; correlate with phenotype.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "DNAH17",
-    "name": "dynein axonemal heavy chain 17",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Associated with selected multiple morphological abnormalities of sperm flagella.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "DNAH8",
-    "name": "dynein axonemal heavy chain 8",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Reported in sperm flagellar structural defects; phenotype match is essential.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "AKAP4",
-    "name": "A-kinase anchoring protein 4",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "sperm_motility"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Important sperm fibrous-sheath protein; human monogenic evidence needs case review.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SLC26A8",
-    "name": "solute carrier family 26 member 8",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_motility",
-      "epithelial_ion_transport"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Rare variants reported with sperm motility and morphology abnormalities.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SPAG17",
-    "name": "sperm associated antigen 17",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Associated with selected flagellar dysfunction; assess respiratory ciliary symptoms.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "QRICH2",
-    "name": "glutamine rich 2",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "spermiogenesis",
-      "sperm_motility"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Biallelic variants reported in selected sperm morphology and motility disorders.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "TTC29",
-    "name": "tetratricopeptide repeat domain 29",
-    "domains": [
-      "male_infertility"
-    ],
-    "pathways": [
-      "sperm_flagellum",
-      "ciliary_motility"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Candidate flagellar gene; human infertility evidence is evolving.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "FGFR3",
-    "name": "fibroblast growth factor receptor 3",
-    "domains": [
-      "urothelial_cancer"
-    ],
-    "pathways": [
-      "RTK_signaling",
-      "MAPK_signaling"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "Activating alterations occur in subsets of urothelial tumors; predictive use is setting-specific.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "ERCC2",
-    "name": "ERCC excision repair 2",
-    "domains": [
-      "urothelial_cancer",
-      "dna_repair"
-    ],
-    "pathways": [
-      "nucleotide_excision_repair",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Somatic alterations are linked to bladder-cancer biology and platinum-response research.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "ERBB2",
-    "name": "erb-b2 receptor tyrosine kinase 2",
-    "domains": [
-      "urothelial_cancer"
-    ],
-    "pathways": [
-      "RTK_signaling",
-      "PI3K_AKT_signaling"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "HER2 expression/amplification may matter in selected settings; assay criteria apply.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "PBRM1",
-    "name": "polybromo 1",
-    "domains": [
-      "renal_cell_carcinoma"
-    ],
-    "pathways": [
-      "chromatin_remodeling",
-      "SWI_SNF"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "Frequently altered in clear-cell renal carcinoma; predictive implications are context-dependent.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "BAP1",
-    "name": "BRCA1 associated protein 1",
-    "domains": [
-      "renal_cell_carcinoma",
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "chromatin_remodeling",
-      "ubiquitin_signaling"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Somatic and germline findings have distinct implications; assess hereditary context.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SETD2",
-    "name": "SET domain containing 2",
-    "domains": [
-      "renal_cell_carcinoma"
-    ],
-    "pathways": [
-      "histone_methylation",
-      "chromatin_remodeling"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "Commonly altered in clear-cell renal carcinoma; gene status alone does not select therapy.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "KDM6A",
-    "name": "lysine demethylase 6A",
-    "domains": [
-      "urothelial_cancer"
-    ],
-    "pathways": [
-      "chromatin_remodeling",
-      "histone_modification"
-    ],
-    "evidence_level": "established_gene_function",
-    "clinical_note": "Recurrently altered in bladder cancer; currently mainly biological/research annotation.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "CDK12",
-    "name": "cyclin dependent kinase 12",
-    "domains": [
-      "prostate_cancer",
-      "dna_repair"
-    ],
-    "pathways": [
-      "transcriptional_regulation",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Biallelic loss defines a molecular subset under study; not equivalent to BRCA1/2.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SPOP",
-    "name": "speckle type BTB/POZ protein",
-    "domains": [
-      "prostate_cancer"
-    ],
-    "pathways": [
-      "androgen_signaling",
-      "ubiquitin_signaling"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Recurrent mutations define a prostate cancer molecular subtype, not a standalone drug marker.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "FOXA1",
-    "name": "forkhead box A1",
-    "domains": [
-      "prostate_cancer"
-    ],
-    "pathways": [
-      "androgen_signaling",
-      "transcriptional_regulation"
-    ],
-    "evidence_level": "research_association",
-    "clinical_note": "Influences prostate lineage and androgen receptor programs; actionability is context-specific.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "PALB2",
-    "name": "partner and localizer of BRCA2",
-    "domains": [
-      "prostate_cancer",
-      "dna_repair"
-    ],
-    "pathways": [
-      "homologous_recombination",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Hereditary cancer relevance; therapy selection requires alteration-specific evidence.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "RAD51D",
-    "name": "RAD51 paralog D",
-    "domains": [
-      "prostate_cancer",
-      "dna_repair"
-    ],
-    "pathways": [
-      "homologous_recombination",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "DNA-repair gene; urologic treatment implications require current indication-specific evidence.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "BRIP1",
-    "name": "BRCA1 interacting protein C-terminal helicase 1",
-    "domains": [
-      "dna_repair",
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "homologous_recombination",
-      "DNA_damage_response"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Hereditary cancer associations are context-specific; do not infer prostate treatment sensitivity.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SDHB",
-    "name": "succinate dehydrogenase complex iron sulfur subunit B",
-    "domains": [
-      "renal_cancer",
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "mitochondrial_metabolism",
-      "TCA_cycle"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Pathogenic variants predispose to SDH-related tumors, including rare renal cancer.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  },
-{
-    "symbol": "SDHC",
-    "name": "succinate dehydrogenase complex subunit C",
-    "domains": [
-      "hereditary_cancer"
-    ],
-    "pathways": [
-      "mitochondrial_metabolism",
-      "TCA_cycle"
-    ],
-    "evidence_level": "gene_disease_association",
-    "clinical_note": "Associated with SDH-deficient tumor predisposition; renal manifestations are uncommon.",
-    "sources": [
-      "NCBI Gene",
-      "HGNC",
-      "ClinVar",
-      "PubMed"
-    ]
-  }
-],
+  ],
   "conditions": [
     {
       "id": "prostate-cancer",
@@ -1514,7 +1432,13 @@ window.UROGENOMIC_DATA = {
         "HOXB13",
         "PTEN",
         "MSH2",
-        "MLH1"
+        "MLH1",
+        "CDK12",
+        "SPOP",
+        "FOXA1",
+        "PALB2",
+        "RAD51D",
+        "BRIP1"
       ],
       "evidence_note": "Testing and therapy selection are stage-, biomarker-, assay- and jurisdiction-specific.",
       "sources": [
@@ -1538,7 +1462,8 @@ window.UROGENOMIC_DATA = {
         "RB1",
         "ERBB2",
         "ERCC2",
-        "MSH2"
+        "MSH2",
+        "KDM6A"
       ],
       "evidence_note": "Molecular testing utility varies by stage and treatment context.",
       "sources": [
@@ -1563,7 +1488,8 @@ window.UROGENOMIC_DATA = {
         "SETD2",
         "MET",
         "FH",
-        "FLCN"
+        "FLCN",
+        "SDHB"
       ],
       "evidence_note": "Histologic subtype and hereditary context are essential.",
       "sources": [
@@ -1626,7 +1552,33 @@ window.UROGENOMIC_DATA = {
         "DMRT1",
         "FSHR",
         "LHCGR",
-        "GNRHR"
+        "GNRHR",
+        "ADGRG2",
+        "PLCZ1",
+        "AURKC",
+        "WEE2",
+        "TEX15",
+        "MEI1",
+        "M1AP",
+        "SYCP3",
+        "SYCE1",
+        "FANCM",
+        "FANCA",
+        "FANCB",
+        "CATSPER2",
+        "CATSPER3",
+        "CATSPER4",
+        "CATSPER5",
+        "CATSPER6",
+        "CFAP44",
+        "CFAP69",
+        "DNAH17",
+        "DNAH8",
+        "AKAP4",
+        "SLC26A8",
+        "SPAG17",
+        "QRICH2",
+        "TTC29"
       ],
       "evidence_note": "Genetic testing indications depend on semen parameters, examination and endocrine phenotype.",
       "sources": [
@@ -1809,6 +1761,86 @@ window.UROGENOMIC_DATA = {
         "HIF1A"
       ],
       "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "meiosis",
+      "name": "Meiosis and meiotic recombination",
+      "genes": [
+        "TEX11",
+        "TEX15",
+        "MEI1",
+        "M1AP",
+        "SYCP3",
+        "SYCE1",
+        "AURKC"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "sperm-flagellum",
+      "name": "Sperm flagellum structure and motility",
+      "genes": [
+        "DNAH1",
+        "DNAH8",
+        "DNAH17",
+        "CFAP43",
+        "CFAP44",
+        "CFAP69",
+        "SPAG17",
+        "AKAP4",
+        "TTC29"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "catsper-calcium",
+      "name": "CATSPER calcium channel signaling",
+      "genes": [
+        "CATSPER1",
+        "CATSPER2",
+        "CATSPER3",
+        "CATSPER4",
+        "CATSPER5",
+        "CATSPER6"
+      ],
+      "resource": "NCBI Gene / literature",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/"
+    },
+    {
+      "id": "fanconi-anemia",
+      "name": "Fanconi anemia DNA repair pathway",
+      "genes": [
+        "FANCA",
+        "FANCB",
+        "FANCM"
+      ],
+      "resource": "Reactome",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "urothelial-rtk",
+      "name": "Urothelial receptor tyrosine kinase signaling",
+      "genes": [
+        "FGFR3",
+        "ERBB2",
+        "ERCC2"
+      ],
+      "resource": "Reactome / literature",
+      "url": "https://reactome.org/"
+    },
+    {
+      "id": "chromatin-remodeling",
+      "name": "Chromatin remodeling in urologic cancers",
+      "genes": [
+        "PBRM1",
+        "BAP1",
+        "SETD2",
+        "KDM6A"
+      ],
+      "resource": "Reactome / literature",
       "url": "https://reactome.org/"
     }
   ],
@@ -2085,8 +2117,7 @@ window.UROGENOMIC_DATA = {
         "ClinicalTrials.gov"
       ],
       "note": "Use depends on indication, biomarker, stage, local approval and current guideline. Research listing does not establish efficacy or approval."
-    }
-  ],
+    },
     {
       "id": "bph-luts-drugs",
       "label": "BPH / LUTS · established medicines",
@@ -2308,7 +2339,8 @@ window.UROGENOMIC_DATA = {
         "PubMed"
       ],
       "note": "Class-level research topics are not individual medicines. Each compound requires its own NCT record, phase, target, indication and results review."
-    },
+    }
+  ],
   "studies": [
     {
       "id": "all-urologic-trials",
