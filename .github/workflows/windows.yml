@@ -1,0 +1,35 @@
+name: Build Windows desktop
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Create Electron wrapper
+        shell: pwsh
+        run: |
+          @'
+          {"name":"urogenomic-atlas","version":"0.1.0","private":true,"description":"UrogenomicAtlas desktop research prototype","main":"main.cjs","scripts":{"dist":"electron-builder --win portable"},"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8"},"build":{"appId":"org.urogenomicatlas.desktop","productName":"UrogenomicAtlas","files":["index.html","main.cjs","package.json"],"win":{"target":["portable"]}}}
+          '@ | Set-Content package.json
+          @'
+          const {app,BrowserWindow}=require('electron');
+          const path=require('path');
+          function createWindow(){const win=new BrowserWindow({width:1400,height:900,minWidth:900,minHeight:650,backgroundColor:'#f4faf6',webPreferences:{contextIsolation:true}});win.loadFile(path.join(__dirname,'index.html'));}
+          app.whenReady().then(createWindow);
+          app.on('window-all-closed',()=>{if(process.platform!=='darwin')app.quit();});
+          '@ | Set-Content main.cjs
+      - run: npm install
+      - run: npm run dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UrogenomicAtlas-Windows
+          path: dist/*.exe
+          if-no-files-found: error
