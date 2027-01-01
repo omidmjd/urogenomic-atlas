@@ -1,0 +1,619 @@
+{
+  "schema_version": "1.0",
+  "source_references": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK1122/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK1339/",
+    "https://search.clinicalgenome.org/",
+    "https://pubmed.ncbi.nlm.nih.gov/?term=primary+ciliary+dyskinesia+male+infertility"
+  ],
+  "records": [
+    {
+      "symbol": "CCDC39",
+      "name": "coiled-coil domain containing 39",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Definitive PCD gene; reported sperm flagellar disorganization and impaired motility in affected individuals. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC40",
+      "name": "coiled-coil domain containing 40",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Definitive PCD gene; sperm flagellar abnormalities and reduced motility may occur in affected men. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC103",
+      "name": "coiled-coil domain containing 103",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Definitive PCD-associated gene; outer dynein-arm docking defects can affect motile cilia and sperm flagella. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC65",
+      "name": "coiled-coil domain containing 65",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated nexin-dynein regulatory complex gene; reproductive phenotype should be assessed individually. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC114",
+      "name": "coiled-coil domain containing 114",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated outer dynein-arm docking gene; possible sperm motility consequences in affected men. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "CCDC151",
+      "name": "coiled-coil domain containing 151",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated outer dynein-arm docking gene; possible male subfertility through flagellar dysfunction. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAH5",
+      "name": "dynein axonemal heavy chain 5",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD gene; motile cilia and sperm flagellar dysfunction can contribute to subfertility. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAH11",
+      "name": "dynein axonemal heavy chain 11",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD gene; motile cilia dysfunction and variable sperm motility effects are reported. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAI1",
+      "name": "dynein axonemal intermediate chain 1",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD gene; dynein-arm defects can impair motile cilia and sperm flagella. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAI2",
+      "name": "dynein axonemal intermediate chain 2",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD gene; flagellar motility may be affected in the context of PCD. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF1",
+      "name": "dynein axonemal assembly factor 1",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "ClinGen definitive PCD gene; dynein-arm assembly defect may affect motile cilia and sperm flagella. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF2",
+      "name": "dynein axonemal assembly factor 2",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD-associated dynein-arm assembly gene; reproductive phenotype is variable. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF3",
+      "name": "dynein axonemal assembly factor 3",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD-associated dynein-arm assembly gene; possible subfertility through flagellar dysfunction. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF4",
+      "name": "dynein axonemal assembly factor 4",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated dynein-arm assembly gene; sperm motility impact requires phenotype-level assessment. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF5",
+      "name": "dynein axonemal assembly factor 5",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated dynein-arm assembly gene; reproductive phenotype may vary. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAAF6",
+      "name": "dynein axonemal assembly factor 6",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "ClinGen definitive X-linked PCD gene; possible effects on motile cilia and sperm flagella. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "LRRC6",
+      "name": "leucine rich repeat containing 6",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD-associated dynein-arm assembly gene; sperm flagellar dysfunction may contribute to subfertility. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SPAG1",
+      "name": "sperm associated antigen 1",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated dynein-arm assembly gene with potential sperm flagellar relevance. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ZMYND10",
+      "name": "zinc finger MYND-type containing 10",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Established PCD-associated gene; dynein-arm assembly defects may affect sperm motility. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "ARMC4",
+      "name": "armadillo repeat containing 4",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated outer dynein-arm docking gene; possible sperm motility phenotype. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TTC25",
+      "name": "tetratricopeptide repeat domain 25",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated outer dynein-arm docking gene; male reproductive effects are variable. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "HYDIN",
+      "name": "HYDIN axonemal central pair apparatus protein",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated central-pair gene; stiff sperm flagella and reduced motility have been reported. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RSPH1",
+      "name": "radial spoke head component 1",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated radial-spoke gene; reproductive phenotype should be evaluated individually. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RSPH4A",
+      "name": "radial spoke head component 4A",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated radial-spoke gene; possible motile cilia and sperm flagellar effects. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "RSPH9",
+      "name": "radial spoke head component 9",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated radial-spoke gene; variable reproductive phenotype. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "NME8",
+      "name": "NME/NM23 family member 8",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "PCD-associated gene with reported sperm motility relevance; confirm current gene nomenclature and variant evidence. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "SPEF2",
+      "name": "sperm flagellar 2",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_pcd_gene_association",
+      "clinical_note": "Reported in sperm flagellar defects and PCD-related phenotypes; evidence is phenotype- and variant-specific. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "USP9Y",
+      "name": "ubiquitin specific peptidase 9, Y-linked",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_gene_disease_association",
+      "clinical_note": "Single-copy AZFa gene; pathogenic loss-of-function variants/deletions are associated with impaired spermatogenesis. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DDX3Y",
+      "name": "DEAD-box helicase 3 Y-linked",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "established_gene_disease_association",
+      "clinical_note": "Single-copy AZFa gene; pathogenic variants/deletions are associated with Y-chromosome infertility and spermatogenic failure. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "TEX14",
+      "name": "testis expressed 14",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "emerging_gene_disease_association",
+      "clinical_note": "Rare biallelic variants reported in human meiotic maturation-arrest azoospermia; evidence remains limited. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "MEIOB",
+      "name": "meiosis specific with OB-fold",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "emerging_gene_disease_association",
+      "clinical_note": "Rare biallelic variants reported in human meiotic maturation-arrest azoospermia; evidence remains limited. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    },
+    {
+      "symbol": "DNAH6",
+      "name": "dynein axonemal heavy chain 6",
+      "domains": [
+        "male_infertility",
+        "primary_ciliary_dyskinesia"
+      ],
+      "pathways": [
+        "sperm_flagellum",
+        "motile_cilia"
+      ],
+      "evidence_level": "emerging_gene_disease_association",
+      "clinical_note": "Reported in selected azoospermia/meiotic arrest cohorts; emerging evidence, not a universally validated diagnostic gene. Gene–disease validity and infertility relevance are not interchangeable; assess phenotype, inheritance, variant classification and segregation.",
+      "sources": [
+        "NCBI Gene",
+        "ClinGen",
+        "PubMed"
+      ]
+    }
+  ]
+}
